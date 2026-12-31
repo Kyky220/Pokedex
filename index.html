@@ -3,101 +3,189 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Pokédex du Stream</title>
+  <title>Pokédex du Stream — KYKY220</title>
   <style>
     :root {
-      --bg: #0e0f13;
-      --surface: #13151c;
-      --card: #171921;
-      --border: #2a2e3d;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
+      --bg: #0c1428;
+      --bg-2: #122040;
+      --surface: rgba(13, 23, 46, 0.9);
+      --card: rgba(18, 31, 61, 0.88);
+      --card-hover: rgba(24, 42, 82, 0.96);
+      --border: rgba(56, 189, 248, 0.22);
+      --border-strong: rgba(56, 189, 248, 0.52);
+      --text: #eef4ff;
+      --muted: #98aecf;
+      --cyan: #38bdf8;
+      --cyan-dim: #1b78a6;
       --gold: #facc15;
-      --accent: #9146ff;
-      --green: #22c55e;
+      --green: #34d399;
     }
+
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
+      min-height: 100vh;
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(37, 99, 235, 0.18), transparent 40%),
+        linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 55%, #080d1a 100%);
       color: var(--text);
+      position: relative;
+      overflow-x: hidden;
     }
+
+    /* Motif Lucario discret inspiré de bglucario.png */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.16;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150' viewBox='0 0 180 150'%3E%3Cg fill='none' stroke='%231b78a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 36 C82 20, 74 14, 70 14 C70 28, 74 44, 83 56 Z'/%3E%3Cpath d='M90 36 C98 20, 106 14, 110 14 C110 28, 106 44, 97 56 Z'/%3E%3Cpath d='M78 58 L54 72 C48 76, 48 84, 56 85 L78 72 Z'/%3E%3Cpath d='M102 58 L126 72 C132 76, 132 84, 124 85 L102 72 Z'/%3E%3Cpath d='M74 75 C66 82, 66 93, 73 95 C78 96, 81 88, 82 80 Z'/%3E%3Cpath d='M106 75 C114 82, 114 93, 107 95 C102 96, 99 88, 98 80 Z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 180px 150px;
+    }
+
     header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 24px;
-      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
       background: var(--surface);
-      position: sticky;
-      top: 0;
-      z-index: 10;
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 8px 28px rgba(4, 9, 22, 0.45);
     }
+
     .brand {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-weight: 800;
-      letter-spacing: .04em;
+      letter-spacing: .05em;
     }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-shadow: 0 0 14px rgba(56, 189, 248, 0.45);
+    }
+
+    .twitch-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--border-strong);
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: background .15s, transform .15s;
+    }
+    .twitch-pill:hover {
+      background: rgba(56, 189, 248, 0.24);
+      transform: translateY(-1px);
+    }
+
     .dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: var(--green);
+      box-shadow: 0 0 10px var(--green);
       display: inline-block;
     }
+
     .sync {
       font-size: 12px;
       color: var(--muted);
       font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
     .wrap {
-      max-width: 1200px;
+      position: relative;
+      z-index: 1;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 20px 24px 48px;
+      padding: 22px 24px 56px;
     }
+
     input, select, button {
       background: var(--card);
       color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
+      border-radius: 10px;
+      padding: 8px 13px;
       font-size: 14px;
+      transition: border-color .15s, background .15s, transform .12s;
     }
-    input:focus, select:focus, button:focus { outline: none; border-color: var(--accent); }
-    button { cursor: pointer; }
+
+    input:focus, select:focus, button:focus {
+      outline: none;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    }
+
+    button { cursor: pointer; font-weight: 600; }
+    button:hover { border-color: var(--border-strong); background: var(--card-hover); }
+
     button.active {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 1px var(--accent);
-      background: #1f2230;
+      border-color: var(--cyan);
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.25), rgba(27, 120, 166, 0.22));
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.24);
     }
+
     .section-title {
       font-size: 12px;
       text-transform: uppercase;
-      letter-spacing: .08em;
-      color: var(--muted);
+      letter-spacing: .1em;
+      color: var(--cyan);
       margin-bottom: 10px;
+      font-weight: 700;
     }
+
     .leaderboard {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
       gap: 10px;
       margin-bottom: 20px;
     }
+
     .lb-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 12px 14px;
       cursor: pointer;
-      transition: transform .12s, border-color .12s;
+      transition: transform .14s, border-color .14s, box-shadow .14s;
     }
-    .lb-card:hover { transform: translateY(-2px); border-color: #4b5563; }
-    .lb-card.active { border-color: var(--gold); }
+    .lb-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+    .lb-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 18px rgba(250, 204, 21, 0.22);
+    }
     .lb-top {
       display: flex;
       justify-content: space-between;
@@ -105,36 +193,71 @@
       margin-bottom: 4px;
     }
     .lb-sub { font-size: 12px; color: var(--muted); }
+
     .profile-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px 20px;
+      background: linear-gradient(135deg, rgba(22, 38, 76, 0.92), rgba(14, 24, 48, 0.94));
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 18px 22px;
       margin-bottom: 16px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
+      box-shadow: 0 10px 30px rgba(4, 10, 24, 0.4);
     }
-    .profile-name { font-size: 18px; font-weight: 700; }
+
+    .profile-main { flex: 1 1 360px; }
+
+    .profile-name {
+      font-size: 20px;
+      font-weight: 800;
+      text-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+    }
+
     .profile-id {
       font-size: 12px;
       color: var(--muted);
-      background: var(--surface);
+      background: rgba(8, 15, 32, 0.75);
+      border: 1px solid var(--border);
       padding: 2px 8px;
       border-radius: 6px;
       margin-left: 8px;
     }
+
     .stats {
       display: flex;
       flex-wrap: wrap;
       gap: 16px;
       font-size: 14px;
       color: var(--muted);
-      margin-top: 6px;
+      margin-top: 8px;
     }
     .stats strong { color: var(--text); }
+
+    .progress-wrap {
+      margin-top: 10px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(8, 15, 32, 0.85);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cyan-dim), var(--cyan), var(--gold));
+      transition: width .35s ease;
+    }
+
+    .profile-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -143,63 +266,71 @@
       align-items: center;
     }
     .spacer { flex: 1; }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
       gap: 12px;
     }
+
     .poke {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 8px;
+      border-radius: 14px;
+      padding: 11px 8px;
       text-align: center;
       position: relative;
-      transition: transform .12s;
+      transition: transform .14s, border-color .14s, box-shadow .14s;
     }
-    .poke:hover { transform: translateY(-2px); }
+    .poke:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+
     .poke.shiny {
       border-color: var(--gold);
-      box-shadow: 0 0 14px rgba(250, 204, 21, 0.18);
-      background: linear-gradient(180deg, rgba(250, 204, 21, 0.08) 0%, var(--card) 55%);
+      box-shadow: 0 0 18px rgba(250, 204, 21, 0.2), 0 0 8px rgba(56, 189, 248, 0.22);
+      background: linear-gradient(180deg, rgba(250, 204, 21, 0.12) 0%, rgba(18, 31, 61, 0.94) 60%);
     }
+
     .badge-shiny {
       position: absolute;
       top: 6px;
       right: 6px;
-      background: var(--gold);
-      color: #111;
+      background: linear-gradient(135deg, #fef08a, var(--gold));
+      color: #0d1526;
       font-size: 10px;
-      font-weight: 800;
+      font-weight: 900;
       padding: 2px 6px;
       border-radius: 999px;
+      box-shadow: 0 0 10px rgba(250, 204, 21, 0.55);
     }
+
     .poke img {
       width: 78px;
       height: 78px;
       object-fit: contain;
       image-rendering: pixelated;
     }
+
     .poke.missing img {
-      filter: grayscale(1) brightness(0.28);
-      opacity: 0.7;
+      filter: grayscale(1) brightness(0.32) contrast(1.1);
+      opacity: 0.65;
     }
+
     .num { font-size: 11px; color: var(--muted); }
     .name {
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
       margin-top: 2px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .status {
-      font-size: 11px;
-      color: var(--muted);
-      margin-top: 4px;
-    }
-    .poke.caught .status { color: #cbd5e1; }
-    .poke.shiny .status { color: var(--gold); font-weight: 600; }
+    .status { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    .poke.caught .status { color: #bae6fd; }
+    .poke.shiny .status { color: var(--gold); font-weight: 700; }
+
     .empty-msg {
       grid-column: 1 / -1;
       text-align: center;
@@ -211,10 +342,13 @@
 <body>
   <header>
     <div class="brand">
-      <span>🔴 POKÉDEX DU STREAM</span>
+      <span class="brand-mark">✦ POKÉDEX DU STREAM</span>
+      <a class="twitch-pill" href="https://www.twitch.tv/kyky220" target="_blank" rel="noopener">Twitch • kyky220</a>
       <span class="sync"><span class="dot"></span> <span id="syncText">Chargement...</span></span>
     </div>
-    <input id="search" type="search" placeholder="Rechercher un dresseur (pseudo ou ID)..." style="min-width:260px;" />
+    <div class="header-actions">
+      <input id="search" type="search" placeholder="Rechercher un dresseur (pseudo ou ID)..." style="min-width:250px;" />
+    </div>
   </header>
 
   <main class="wrap">
@@ -222,21 +356,27 @@
     <div class="leaderboard" id="leaderboard"></div>
 
     <div class="profile-box" id="profileBox">
-      <div>
+      <div class="profile-main">
         <div>
           <span class="profile-name" id="profileName">—</span>
           <span class="profile-id" id="profileId">ID: —</span>
         </div>
         <div class="stats" id="profileStats"></div>
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
       </div>
-      <select id="trainerSelect"></select>
+      <div class="profile-controls">
+        <select id="trainerSelect"></select>
+        <button type="button" id="copyLinkBtn" title="Copier le lien direct de ce dresseur">Copier le lien</button>
+      </div>
     </div>
 
     <div class="filters">
       <button class="active" data-filter="all">Tous</button>
       <button data-filter="caught">Capturés</button>
       <button data-filter="missing">Manquants</button>
-      <button data-filter="shiny">✨ Shinys</button>
+      <button data-filter="shiny">✦ Shinys</button>
       <div class="spacer"></div>
       <select id="genFilter">
         <option value="all">Toutes les générations</option>
@@ -257,6 +397,7 @@
 
   <script>
     const TOTAL_DEX = 1025;
+    const MEDALS = ["🥇", "🥈", "🥉", "#4", "#5"];
     const GENS = {
       1: [1, 151], 2: [152, 251], 3: [252, 386],
       4: [387, 493], 5: [494, 649], 6: [650, 721],
@@ -322,8 +463,8 @@
         const card = document.createElement("div");
         card.className = "lb-card" + (id === currentId ? " active" : "");
         card.innerHTML =
-          `<div class="lb-top"><span>#${idx + 1} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
-          `<div class="lb-sub">${total} Pokémon • ✨ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>`;
+          `<div class="lb-top"><span>${MEDALS[idx]} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
+          `<div class="lb-sub">${total} Pokémon • ✦ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>`;
         card.onclick = () => selectTrainer(id);
         lb.appendChild(card);
       });
@@ -345,13 +486,15 @@
       const captures = trainer.captures || [];
       const byId = new Map(captures.map(c => [Number(c.id), c]));
       const shinysCount = captures.filter(c => c.shiny).length;
-      const pct = ((captures.length / TOTAL_DEX) * 100).toFixed(1);
+      const pctNum = (captures.length / TOTAL_DEX) * 100;
+      const pct = pctNum.toFixed(1);
 
       document.getElementById("profileName").textContent = trainer.pseudo || currentId;
       document.getElementById("profileId").textContent = "ID: " + currentId;
       document.getElementById("profileStats").innerHTML =
         `<span><strong>${captures.length}</strong> / ${TOTAL_DEX} capturés (${pct}%)</span>` +
-        `<span>✨ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>`;
+        `<span>✦ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>`;
+      document.getElementById("progressBar").style.width = Math.min(100, pctNum) + "%";
 
       const [startId, endId] = genFilter === "all" ? [1, TOTAL_DEX] : GENS[genFilter];
       const grid = document.getElementById("grid");
@@ -375,7 +518,7 @@
         const el = document.createElement("div");
         el.className = "poke " + (caught ? "caught " : "missing ") + (isShiny ? "shiny" : "");
         el.innerHTML =
-          (isShiny ? '<span class="badge-shiny">✨ SHINY</span>' : "") +
+          (isShiny ? '<span class="badge-shiny">✦ SHINY</span>' : "") +
           `<img loading="lazy" src="${sprite}" alt="${escapeHtml(label)}" />` +
           `<div class="num">#${String(id).padStart(4, "0")}</div>` +
           `<div class="name">${escapeHtml(label)}</div>` +
@@ -394,6 +537,21 @@
         { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]
       ));
     }
+
+    document.getElementById("copyLinkBtn").addEventListener("click", async () => {
+      if (!currentId) return;
+      const url = new URL(window.location);
+      url.searchParams.set("id", currentId);
+      const btn = document.getElementById("copyLinkBtn");
+      try {
+        await navigator.clipboard.writeText(url.toString());
+        btn.textContent = "Copié !";
+        setTimeout(() => (btn.textContent = "Copier le lien"), 1600);
+      } catch {
+        btn.textContent = "Erreur";
+        setTimeout(() => (btn.textContent = "Copier le lien"), 1600);
+      }
+    });
 
     document.getElementById("search").addEventListener("input", renderAll);
     document.getElementById("trainerSelect").addEventListener("change", e => selectTrainer(e.target.value));
