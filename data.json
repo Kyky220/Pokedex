@@ -1,0 +1,145 @@
+{
+  "derniere_maj": "31/12/2026 15:29",
+  "dresseurs": {
+    "45477bd5-0cb8-49c1-9322-4ddfa221042c": {
+      "pseudo": "Dresseur_45477bd5",
+      "captures": [
+        {
+          "id": 1,
+          "name": "Bulbizarre",
+          "shiny": false
+        },
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 60,
+          "name": "Ptitard",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": true
+        },
+        {
+          "id": 77,
+          "name": "Ponyta",
+          "shiny": false
+        },
+        {
+          "id": 98,
+          "name": "Krabby",
+          "shiny": false
+        },
+        {
+          "id": 119,
+          "name": "Poissoroy",
+          "shiny": false
+        },
+        {
+          "id": 127,
+          "name": "Scarabrute",
+          "shiny": false
+        },
+        {
+          "id": 137,
+          "name": "Porygon",
+          "shiny": false
+        },
+        {
+          "id": 140,
+          "name": "Kabuto",
+          "shiny": false
+        },
+        {
+          "id": 141,
+          "name": "Kabutops",
+          "shiny": false
+        },
+        {
+          "id": 145,
+          "name": "Électhor",
+          "shiny": false
+        },
+        {
+          "id": 167,
+          "name": "Mimigal",
+          "shiny": false
+        },
+        {
+          "id": 189,
+          "name": "Cotovol",
+          "shiny": false
+        },
+        {
+          "id": 234,
+          "name": "Cerfrousse",
+          "shiny": false
+        },
+        {
+          "id": 239,
+          "name": "Élekid",
+          "shiny": false
+        },
+        {
+          "id": 242,
+          "name": "Leuphorie",
+          "shiny": false
+        },
+        {
+          "id": 249,
+          "name": "Lugia",
+          "shiny": false
+        },
+        {
+          "id": 251,
+          "name": "Celebi",
+          "shiny": false
+        },
+        {
+          "id": 257,
+          "name": "Braségali",
+          "shiny": false
+        },
+        {
+          "id": 414,
+          "name": "Papilord",
+          "shiny": false
+        },
+        {
+          "id": 470,
+          "name": "Phyllali",
+          "shiny": false
+        },
+        {
+          "id": 525,
+          "name": "Geolithe",
+          "shiny": false
+        },
+        {
+          "id": 614,
+          "name": "Polagriffe",
+          "shiny": false
+        },
+        {
+          "id": 842,
+          "name": "Dratatin",
+          "shiny": false
+        },
+        {
+          "id": 880,
+          "name": "Galvagon",
+          "shiny": false
+        },
+        {
+          "id": 985,
+          "name": "Hurle-Queue",
+          "shiny": false
+        }
+      ]
+    }
+  }
+}
