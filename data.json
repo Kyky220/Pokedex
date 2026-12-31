@@ -1,5 +1,5 @@
 {
-  "derniere_maj": "31/12/2026 16:35",
+  "derniere_maj": "31/12/2026 17:12",
   "dresseurs": {
     "0636dded-9dcb-4b05-9c24-94b0515d7e23": {
       "pseudo": "Dresseur_0636dded",
@@ -2216,7 +2216,7 @@
       ]
     },
     "9d500298-006b-44b5-98e1-a06e406adf73": {
-      "pseudo": "Dresseur_9d500298",
+      "pseudo": "ragnarrlothbrok13",
       "captures": [
         {
           "id": 19,
@@ -2546,6 +2546,11 @@
         {
           "id": 629,
           "name": "Vostourno",
+          "shiny": false
+        },
+        {
+          "id": 637,
+          "name": "Pyrax",
           "shiny": false
         },
         {
