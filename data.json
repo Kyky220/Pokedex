@@ -1,8 +1,892 @@
 {
-  "derniere_maj": "31/12/2026 15:29",
+  "derniere_maj": "31/12/2026 15:59",
   "dresseurs": {
+    "0636dded-9dcb-4b05-9c24-94b0515d7e23": {
+      "pseudo": "Dresseur_0636dded",
+      "captures": [
+        {
+          "id": 41,
+          "name": "Nosferapti",
+          "shiny": false
+        },
+        {
+          "id": 94,
+          "name": "Ectoplasma",
+          "shiny": false
+        },
+        {
+          "id": 104,
+          "name": "Osselait",
+          "shiny": false
+        },
+        {
+          "id": 146,
+          "name": "Sulfura",
+          "shiny": false
+        }
+      ]
+    },
+    "0efe0bef-b075-47ef-9347-6081cfe3d639": {
+      "pseudo": "Dresseur_0efe0bef",
+      "captures": [
+        {
+          "id": 133,
+          "name": "Évoli",
+          "shiny": false
+        },
+        {
+          "id": 280,
+          "name": "Tarsal",
+          "shiny": false
+        },
+        {
+          "id": 286,
+          "name": "Chapignon",
+          "shiny": false
+        },
+        {
+          "id": 829,
+          "name": "Tournicoton",
+          "shiny": false
+        }
+      ]
+    },
+    "14116158-7e4f-4a7a-9388-c318f3418add": {
+      "pseudo": "Dresseur_14116158",
+      "captures": [
+        {
+          "id": 14,
+          "name": "Coconfort",
+          "shiny": false
+        },
+        {
+          "id": 42,
+          "name": "Nosferalto",
+          "shiny": false
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv",
+          "shiny": false
+        },
+        {
+          "id": 96,
+          "name": "Soporifik",
+          "shiny": false
+        },
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": false
+        },
+        {
+          "id": 111,
+          "name": "Rhinocorne",
+          "shiny": false
+        },
+        {
+          "id": 112,
+          "name": "Rhinoféros",
+          "shiny": false
+        },
+        {
+          "id": 120,
+          "name": "Stari",
+          "shiny": false
+        },
+        {
+          "id": 121,
+          "name": "Staross",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 153,
+          "name": "Macronium",
+          "shiny": false
+        },
+        {
+          "id": 188,
+          "name": "Floravol",
+          "shiny": false
+        },
+        {
+          "id": 222,
+          "name": "Corayon",
+          "shiny": false
+        },
+        {
+          "id": 241,
+          "name": "Écrémeuh",
+          "shiny": false
+        },
+        {
+          "id": 336,
+          "name": "Séviper",
+          "shiny": false
+        },
+        {
+          "id": 973,
+          "name": "Flamenroule",
+          "shiny": false
+        }
+      ]
+    },
+    "15d4fd89-8ae2-48bb-b48a-162f77547721": {
+      "pseudo": "Dresseur_15d4fd89",
+      "captures": []
+    },
+    "207552b5-4d2d-45e7-b66c-54f0f0c748ac": {
+      "pseudo": "Dresseur_207552b5",
+      "captures": [
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": false
+        },
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 5,
+          "name": "Reptincel",
+          "shiny": false
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu",
+          "shiny": false
+        },
+        {
+          "id": 9,
+          "name": "Tortank",
+          "shiny": false
+        },
+        {
+          "id": 13,
+          "name": "Aspicot",
+          "shiny": false
+        },
+        {
+          "id": 15,
+          "name": "Dardargnan",
+          "shiny": false
+        },
+        {
+          "id": 21,
+          "name": "Piafabec",
+          "shiny": false
+        },
+        {
+          "id": 30,
+          "name": "Nidorina",
+          "shiny": false
+        },
+        {
+          "id": 32,
+          "name": "Nidoran♂",
+          "shiny": false
+        },
+        {
+          "id": 34,
+          "name": "Nidoking",
+          "shiny": false
+        },
+        {
+          "id": 42,
+          "name": "Nosferalto",
+          "shiny": false
+        },
+        {
+          "id": 44,
+          "name": "Ortide",
+          "shiny": false
+        },
+        {
+          "id": 53,
+          "name": "Persian",
+          "shiny": false
+        },
+        {
+          "id": 57,
+          "name": "Colossinge",
+          "shiny": false
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "shiny": false
+        },
+        {
+          "id": 60,
+          "name": "Ptitard",
+          "shiny": false
+        },
+        {
+          "id": 62,
+          "name": "Tartard",
+          "shiny": false
+        },
+        {
+          "id": 63,
+          "name": "Abra",
+          "shiny": false
+        },
+        {
+          "id": 72,
+          "name": "Tentacool",
+          "shiny": false
+        },
+        {
+          "id": 74,
+          "name": "Racaillou",
+          "shiny": false
+        },
+        {
+          "id": 77,
+          "name": "Ponyta",
+          "shiny": false
+        },
+        {
+          "id": 78,
+          "name": "Galopa",
+          "shiny": false
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv",
+          "shiny": false
+        },
+        {
+          "id": 95,
+          "name": "Onix",
+          "shiny": false
+        },
+        {
+          "id": 97,
+          "name": "Hypnomade",
+          "shiny": false
+        },
+        {
+          "id": 98,
+          "name": "Krabby",
+          "shiny": false
+        },
+        {
+          "id": 99,
+          "name": "Krabboss",
+          "shiny": false
+        },
+        {
+          "id": 103,
+          "name": "Noadkoko",
+          "shiny": false
+        },
+        {
+          "id": 104,
+          "name": "Osselait",
+          "shiny": false
+        },
+        {
+          "id": 107,
+          "name": "Tygnon",
+          "shiny": false
+        },
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": false
+        },
+        {
+          "id": 109,
+          "name": "Smogo",
+          "shiny": false
+        },
+        {
+          "id": 111,
+          "name": "Rhinocorne",
+          "shiny": false
+        },
+        {
+          "id": 113,
+          "name": "Leveinard",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        },
+        {
+          "id": 115,
+          "name": "Kangourex",
+          "shiny": false
+        },
+        {
+          "id": 116,
+          "name": "Hypotrempe",
+          "shiny": false
+        },
+        {
+          "id": 117,
+          "name": "Hypocéan",
+          "shiny": false
+        },
+        {
+          "id": 126,
+          "name": "Magmar",
+          "shiny": false
+        },
+        {
+          "id": 132,
+          "name": "Métamorph",
+          "shiny": false
+        },
+        {
+          "id": 136,
+          "name": "Pyroli",
+          "shiny": false
+        },
+        {
+          "id": 139,
+          "name": "Amonistar",
+          "shiny": false
+        },
+        {
+          "id": 141,
+          "name": "Kabutops",
+          "shiny": false
+        },
+        {
+          "id": 142,
+          "name": "Ptéra",
+          "shiny": false
+        },
+        {
+          "id": 144,
+          "name": "Artikodin",
+          "shiny": false
+        },
+        {
+          "id": 147,
+          "name": "Minidraco",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 151,
+          "name": "Mew",
+          "shiny": false
+        },
+        {
+          "id": 153,
+          "name": "Macronium",
+          "shiny": false
+        },
+        {
+          "id": 155,
+          "name": "Héricendre",
+          "shiny": false
+        },
+        {
+          "id": 158,
+          "name": "Kaiminus",
+          "shiny": false
+        },
+        {
+          "id": 160,
+          "name": "Aligatueur",
+          "shiny": false
+        },
+        {
+          "id": 165,
+          "name": "Coxy",
+          "shiny": false
+        },
+        {
+          "id": 166,
+          "name": "Coxyclaque",
+          "shiny": false
+        },
+        {
+          "id": 170,
+          "name": "Loupio",
+          "shiny": false
+        },
+        {
+          "id": 174,
+          "name": "Toudoudou",
+          "shiny": false
+        },
+        {
+          "id": 181,
+          "name": "Pharamp",
+          "shiny": false
+        },
+        {
+          "id": 183,
+          "name": "Marill",
+          "shiny": false
+        },
+        {
+          "id": 188,
+          "name": "Floravol",
+          "shiny": false
+        },
+        {
+          "id": 190,
+          "name": "Capumain",
+          "shiny": false
+        },
+        {
+          "id": 197,
+          "name": "Noctali",
+          "shiny": false
+        },
+        {
+          "id": 198,
+          "name": "Cornèbre",
+          "shiny": false
+        },
+        {
+          "id": 200,
+          "name": "Feuforêve",
+          "shiny": false
+        },
+        {
+          "id": 203,
+          "name": "Girafarig",
+          "shiny": false
+        },
+        {
+          "id": 212,
+          "name": "Cizayox",
+          "shiny": false
+        },
+        {
+          "id": 221,
+          "name": "Cochignon",
+          "shiny": false
+        },
+        {
+          "id": 228,
+          "name": "Malosse",
+          "shiny": false
+        },
+        {
+          "id": 238,
+          "name": "Lippouti",
+          "shiny": false
+        },
+        {
+          "id": 243,
+          "name": "Raikou",
+          "shiny": false
+        },
+        {
+          "id": 244,
+          "name": "Entei",
+          "shiny": false
+        },
+        {
+          "id": 245,
+          "name": "Suicune",
+          "shiny": false
+        },
+        {
+          "id": 248,
+          "name": "Tyranocif",
+          "shiny": false
+        },
+        {
+          "id": 258,
+          "name": "Gobou",
+          "shiny": false
+        },
+        {
+          "id": 259,
+          "name": "Flobio",
+          "shiny": false
+        },
+        {
+          "id": 264,
+          "name": "Linéon",
+          "shiny": false
+        },
+        {
+          "id": 268,
+          "name": "Blindalys",
+          "shiny": false
+        },
+        {
+          "id": 283,
+          "name": "Arakdo",
+          "shiny": false
+        },
+        {
+          "id": 287,
+          "name": "Parecool",
+          "shiny": false
+        },
+        {
+          "id": 311,
+          "name": "Posipi",
+          "shiny": false
+        },
+        {
+          "id": 320,
+          "name": "Wailmer",
+          "shiny": false
+        },
+        {
+          "id": 336,
+          "name": "Séviper",
+          "shiny": false
+        },
+        {
+          "id": 346,
+          "name": "Vacilys",
+          "shiny": false
+        },
+        {
+          "id": 373,
+          "name": "Drattak",
+          "shiny": false
+        },
+        {
+          "id": 390,
+          "name": "Ouisticram",
+          "shiny": false
+        },
+        {
+          "id": 432,
+          "name": "Chaffreux",
+          "shiny": false
+        },
+        {
+          "id": 480,
+          "name": "Créhelf",
+          "shiny": false
+        },
+        {
+          "id": 488,
+          "name": "Cresselia",
+          "shiny": false
+        },
+        {
+          "id": 500,
+          "name": "Roitiflam",
+          "shiny": false
+        },
+        {
+          "id": 501,
+          "name": "Moustillon",
+          "shiny": false
+        },
+        {
+          "id": 666,
+          "name": "Prismillon",
+          "shiny": false
+        },
+        {
+          "id": 721,
+          "name": "Volcanion",
+          "shiny": false
+        },
+        {
+          "id": 743,
+          "name": "Rubombelle",
+          "shiny": false
+        },
+        {
+          "id": 788,
+          "name": "Tokopisco",
+          "shiny": false
+        },
+        {
+          "id": 820,
+          "name": "Rongrigou",
+          "shiny": false
+        },
+        {
+          "id": 840,
+          "name": "Verpom",
+          "shiny": false
+        },
+        {
+          "id": 877,
+          "name": "Morpeko",
+          "shiny": false
+        }
+      ]
+    },
+    "2c025d27-108a-4fdc-9e5c-cbe23cb7865d": {
+      "pseudo": "Dresseur_2c025d27",
+      "captures": [
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": false
+        },
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 5,
+          "name": "Reptincel",
+          "shiny": false
+        },
+        {
+          "id": 10,
+          "name": "Chenipan",
+          "shiny": false
+        },
+        {
+          "id": 21,
+          "name": "Piafabec",
+          "shiny": false
+        },
+        {
+          "id": 30,
+          "name": "Nidorina",
+          "shiny": false
+        },
+        {
+          "id": 31,
+          "name": "Nidoqueen",
+          "shiny": false
+        },
+        {
+          "id": 43,
+          "name": "Mystherbe",
+          "shiny": false
+        },
+        {
+          "id": 48,
+          "name": "Mimitoss",
+          "shiny": false
+        },
+        {
+          "id": 53,
+          "name": "Persian",
+          "shiny": false
+        },
+        {
+          "id": 63,
+          "name": "Abra",
+          "shiny": false
+        },
+        {
+          "id": 64,
+          "name": "Kadabra",
+          "shiny": false
+        },
+        {
+          "id": 66,
+          "name": "Machoc",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 71,
+          "name": "Empiflor",
+          "shiny": false
+        },
+        {
+          "id": 87,
+          "name": "Lamantine",
+          "shiny": false
+        },
+        {
+          "id": 90,
+          "name": "Kokiyas",
+          "shiny": false
+        },
+        {
+          "id": 95,
+          "name": "Onix",
+          "shiny": false
+        },
+        {
+          "id": 105,
+          "name": "Ossatueur",
+          "shiny": false
+        },
+        {
+          "id": 130,
+          "name": "Léviator",
+          "shiny": false
+        },
+        {
+          "id": 134,
+          "name": "Aquali",
+          "shiny": false
+        },
+        {
+          "id": 154,
+          "name": "Méganium",
+          "shiny": false
+        },
+        {
+          "id": 204,
+          "name": "Pomdepik",
+          "shiny": false
+        },
+        {
+          "id": 220,
+          "name": "Marcacrin",
+          "shiny": false
+        },
+        {
+          "id": 225,
+          "name": "Cadoizo",
+          "shiny": false
+        },
+        {
+          "id": 289,
+          "name": "Monaflèmit",
+          "shiny": false
+        },
+        {
+          "id": 319,
+          "name": "Sharpedo",
+          "shiny": false
+        },
+        {
+          "id": 350,
+          "name": "Milobellus",
+          "shiny": true
+        },
+        {
+          "id": 385,
+          "name": "Jirachi",
+          "shiny": false
+        },
+        {
+          "id": 425,
+          "name": "Baudrive",
+          "shiny": false
+        },
+        {
+          "id": 491,
+          "name": "Darkrai",
+          "shiny": false
+        },
+        {
+          "id": 728,
+          "name": "Otaquin",
+          "shiny": false
+        },
+        {
+          "id": 805,
+          "name": "Ama-Ama",
+          "shiny": false
+        },
+        {
+          "id": 817,
+          "name": "Arrozard",
+          "shiny": false
+        },
+        {
+          "id": 890,
+          "name": "Éthernatos",
+          "shiny": false
+        }
+      ]
+    },
+    "2c877be5-7f06-4701-a901-1ea9c98e5d79": {
+      "pseudo": "Dresseur_2c877be5",
+      "captures": []
+    },
+    "2e5b3580-a7a1-40fc-b868-bf2a8647bf26": {
+      "pseudo": "Dresseur_2e5b3580",
+      "captures": [
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 90,
+          "name": "Kokiyas",
+          "shiny": false
+        },
+        {
+          "id": 197,
+          "name": "Noctali",
+          "shiny": false
+        },
+        {
+          "id": 265,
+          "name": "Chenipotte",
+          "shiny": false
+        },
+        {
+          "id": 295,
+          "name": "Brouhabam",
+          "shiny": false
+        },
+        {
+          "id": 327,
+          "name": "Spinda",
+          "shiny": false
+        },
+        {
+          "id": 597,
+          "name": "Grindur",
+          "shiny": false
+        }
+      ]
+    },
+    "30feba48-dad7-4000-b118-b38cb14772ed": {
+      "pseudo": "Dresseur_30feba48",
+      "captures": []
+    },
+    "369ea2db-8dad-4bfb-8b3d-aeb50e809904": {
+      "pseudo": "Dresseur_369ea2db",
+      "captures": []
+    },
+    "3ea3c666-aebc-43e5-9dd7-e2bd84718591": {
+      "pseudo": "Dresseur_3ea3c666",
+      "captures": []
+    },
+    "40be8b2a-b555-435f-ab62-d5a9993d36d3": {
+      "pseudo": "Dresseur_40be8b2a",
+      "captures": [
+        {
+          "id": 101,
+          "name": "Électrode",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        }
+      ]
+    },
+    "451066b5-71ee-4eee-adc7-fa704cad8181": {
+      "pseudo": "Dresseur_451066b5",
+      "captures": []
+    },
     "45477bd5-0cb8-49c1-9322-4ddfa221042c": {
-      "pseudo": "Dresseur_45477bd5",
+      "pseudo": "Kyky220",
       "captures": [
         {
           "id": 1,
@@ -12,6 +896,11 @@
         {
           "id": 3,
           "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 5,
+          "name": "Reptincel",
           "shiny": false
         },
         {
@@ -115,6 +1004,11 @@
           "shiny": false
         },
         {
+          "id": 490,
+          "name": "Manaphy",
+          "shiny": false
+        },
+        {
           "id": 525,
           "name": "Geolithe",
           "shiny": false
@@ -137,6 +1031,3413 @@
         {
           "id": 985,
           "name": "Hurle-Queue",
+          "shiny": false
+        }
+      ]
+    },
+    "458a0f65-60e8-4c1a-a023-73b38aa2f95e": {
+      "pseudo": "Dresseur_458a0f65",
+      "captures": [
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": true
+        },
+        {
+          "id": 153,
+          "name": "Macronium",
+          "shiny": false
+        },
+        {
+          "id": 230,
+          "name": "Hyporoi",
+          "shiny": false
+        },
+        {
+          "id": 396,
+          "name": "Étourmi",
+          "shiny": false
+        },
+        {
+          "id": 478,
+          "name": "Momartik",
+          "shiny": false
+        },
+        {
+          "id": 486,
+          "name": "Regigigas",
+          "shiny": false
+        },
+        {
+          "id": 493,
+          "name": "Arceus",
+          "shiny": false
+        },
+        {
+          "id": 650,
+          "name": "Marisson",
+          "shiny": false
+        },
+        {
+          "id": 804,
+          "name": "Mandrillon",
+          "shiny": false
+        },
+        {
+          "id": 817,
+          "name": "Arrozard",
+          "shiny": false
+        }
+      ]
+    },
+    "458a7621-bbf2-4b59-88ea-738334d2c4e3": {
+      "pseudo": "Dresseur_458a7621",
+      "captures": []
+    },
+    "49526966-4b8d-4fb2-afa2-90ad4fbf0b03": {
+      "pseudo": "Dresseur_49526966",
+      "captures": []
+    },
+    "52abf6d4-2e32-4111-b76b-9b052e4d0387": {
+      "pseudo": "Dresseur_52abf6d4",
+      "captures": [
+        {
+          "id": 39,
+          "name": "Rondoudou",
+          "shiny": false
+        }
+      ]
+    },
+    "53222d4e-c2a3-4a79-b8ea-9ce263499db9": {
+      "pseudo": "Dresseur_53222d4e",
+      "captures": []
+    },
+    "57e06863-ad92-477b-a161-5c1e93c41db2": {
+      "pseudo": "Dresseur_57e06863",
+      "captures": [
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": false
+        },
+        {
+          "id": 7,
+          "name": "Carapuce",
+          "shiny": false
+        },
+        {
+          "id": 13,
+          "name": "Aspicot",
+          "shiny": false
+        },
+        {
+          "id": 15,
+          "name": "Dardargnan",
+          "shiny": false
+        },
+        {
+          "id": 17,
+          "name": "Roucoups",
+          "shiny": false
+        },
+        {
+          "id": 24,
+          "name": "Arbok",
+          "shiny": false
+        },
+        {
+          "id": 36,
+          "name": "Mélodelfe",
+          "shiny": false
+        },
+        {
+          "id": 41,
+          "name": "Nosferapti",
+          "shiny": false
+        },
+        {
+          "id": 42,
+          "name": "Nosferalto",
+          "shiny": false
+        },
+        {
+          "id": 49,
+          "name": "Aéromite",
+          "shiny": false
+        },
+        {
+          "id": 53,
+          "name": "Persian",
+          "shiny": false
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur",
+          "shiny": false
+        },
+        {
+          "id": 70,
+          "name": "Boustiflor",
+          "shiny": false
+        },
+        {
+          "id": 80,
+          "name": "Flagadoss",
+          "shiny": false
+        },
+        {
+          "id": 100,
+          "name": "Voltorbe",
+          "shiny": false
+        },
+        {
+          "id": 105,
+          "name": "Ossatueur",
+          "shiny": false
+        },
+        {
+          "id": 118,
+          "name": "Poissirène",
+          "shiny": false
+        },
+        {
+          "id": 121,
+          "name": "Staross",
+          "shiny": false
+        },
+        {
+          "id": 127,
+          "name": "Scarabrute",
+          "shiny": false
+        },
+        {
+          "id": 132,
+          "name": "Métamorph",
+          "shiny": false
+        },
+        {
+          "id": 139,
+          "name": "Amonistar",
+          "shiny": false
+        },
+        {
+          "id": 162,
+          "name": "Fouinar",
+          "shiny": false
+        },
+        {
+          "id": 180,
+          "name": "Lainergie",
+          "shiny": false
+        },
+        {
+          "id": 183,
+          "name": "Marill",
+          "shiny": false
+        },
+        {
+          "id": 184,
+          "name": "Azumarill",
+          "shiny": false
+        },
+        {
+          "id": 185,
+          "name": "Simularbre",
+          "shiny": false
+        },
+        {
+          "id": 186,
+          "name": "Tarpaud",
+          "shiny": false
+        },
+        {
+          "id": 193,
+          "name": "Yanma",
+          "shiny": false
+        },
+        {
+          "id": 200,
+          "name": "Feuforêve",
+          "shiny": false
+        },
+        {
+          "id": 225,
+          "name": "Cadoizo",
+          "shiny": false
+        },
+        {
+          "id": 226,
+          "name": "Démanta",
+          "shiny": false
+        },
+        {
+          "id": 231,
+          "name": "Phanpy",
+          "shiny": false
+        },
+        {
+          "id": 240,
+          "name": "Magby",
+          "shiny": false
+        },
+        {
+          "id": 249,
+          "name": "Lugia",
+          "shiny": false
+        },
+        {
+          "id": 284,
+          "name": "Maskadra",
+          "shiny": false
+        },
+        {
+          "id": 302,
+          "name": "Ténéfix",
+          "shiny": false
+        },
+        {
+          "id": 306,
+          "name": "Galeking",
+          "shiny": false
+        },
+        {
+          "id": 307,
+          "name": "Méditikka",
+          "shiny": true
+        },
+        {
+          "id": 376,
+          "name": "Métalosse",
+          "shiny": false
+        },
+        {
+          "id": 381,
+          "name": "Latios",
+          "shiny": false
+        },
+        {
+          "id": 444,
+          "name": "Carmache",
+          "shiny": false
+        },
+        {
+          "id": 499,
+          "name": "Grotichon",
+          "shiny": false
+        },
+        {
+          "id": 591,
+          "name": "Gaulet",
+          "shiny": false
+        },
+        {
+          "id": 823,
+          "name": "Corvaillus",
+          "shiny": false
+        }
+      ]
+    },
+    "5bdcf76d-865e-46b3-854a-67f8b2d0b2a4": {
+      "pseudo": "Dresseur_5bdcf76d",
+      "captures": []
+    },
+    "5c503fab-1120-48d0-9f36-66a37117d0f4": {
+      "pseudo": "Dresseur_5c503fab",
+      "captures": []
+    },
+    "5d875aac-a9cc-471a-a42a-037eef9271e9": {
+      "pseudo": "Dresseur_5d875aac",
+      "captures": [
+        {
+          "id": 20,
+          "name": "Rattatac",
+          "shiny": false
+        },
+        {
+          "id": 25,
+          "name": "Pikachu",
+          "shiny": false
+        },
+        {
+          "id": 31,
+          "name": "Nidoqueen",
+          "shiny": false
+        },
+        {
+          "id": 33,
+          "name": "Nidorino",
+          "shiny": false
+        },
+        {
+          "id": 38,
+          "name": "Feunard",
+          "shiny": false
+        },
+        {
+          "id": 75,
+          "name": "Gravalanch",
+          "shiny": false
+        },
+        {
+          "id": 79,
+          "name": "Ramoloss",
+          "shiny": false
+        },
+        {
+          "id": 92,
+          "name": "Fantominus",
+          "shiny": false
+        },
+        {
+          "id": 110,
+          "name": "Smogogo",
+          "shiny": false
+        },
+        {
+          "id": 116,
+          "name": "Hypotrempe",
+          "shiny": false
+        },
+        {
+          "id": 124,
+          "name": "Lippoutou",
+          "shiny": false
+        },
+        {
+          "id": 163,
+          "name": "Hoothoot",
+          "shiny": false
+        },
+        {
+          "id": 172,
+          "name": "Pichu",
+          "shiny": false
+        },
+        {
+          "id": 177,
+          "name": "Natu",
+          "shiny": false
+        },
+        {
+          "id": 186,
+          "name": "Tarpaud",
+          "shiny": false
+        },
+        {
+          "id": 198,
+          "name": "Cornèbre",
+          "shiny": false
+        },
+        {
+          "id": 201,
+          "name": "Zarbi",
+          "shiny": false
+        },
+        {
+          "id": 233,
+          "name": "Porygon2",
+          "shiny": false
+        },
+        {
+          "id": 328,
+          "name": "Kraknoix",
+          "shiny": false
+        },
+        {
+          "id": 337,
+          "name": "Séléroc",
+          "shiny": false
+        },
+        {
+          "id": 385,
+          "name": "Jirachi",
+          "shiny": false
+        }
+      ]
+    },
+    "62e64a98-6544-4ed4-a2c9-f9de87d66ccc": {
+      "pseudo": "Dresseur_62e64a98",
+      "captures": []
+    },
+    "65682bfc-4ea3-4a22-bf5e-eaf2b0a778e4": {
+      "pseudo": "Dresseur_65682bfc",
+      "captures": [
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        }
+      ]
+    },
+    "691c3db6-6cbd-42ac-8e77-dde73f122b9b": {
+      "pseudo": "Dresseur_691c3db6",
+      "captures": [
+        {
+          "id": 20,
+          "name": "Rattatac",
+          "shiny": false
+        },
+        {
+          "id": 27,
+          "name": "Sabelette",
+          "shiny": false
+        },
+        {
+          "id": 39,
+          "name": "Rondoudou",
+          "shiny": false
+        },
+        {
+          "id": 45,
+          "name": "Rafflésia",
+          "shiny": false
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur",
+          "shiny": false
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "shiny": false
+        },
+        {
+          "id": 112,
+          "name": "Rhinoféros",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        },
+        {
+          "id": 121,
+          "name": "Staross",
+          "shiny": false
+        },
+        {
+          "id": 124,
+          "name": "Lippoutou",
+          "shiny": false
+        },
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 138,
+          "name": "Amonita",
+          "shiny": false
+        },
+        {
+          "id": 162,
+          "name": "Fouinar",
+          "shiny": false
+        },
+        {
+          "id": 190,
+          "name": "Capumain",
+          "shiny": false
+        },
+        {
+          "id": 209,
+          "name": "Snubbull",
+          "shiny": false
+        },
+        {
+          "id": 215,
+          "name": "Farfuret",
+          "shiny": false
+        },
+        {
+          "id": 222,
+          "name": "Corayon",
+          "shiny": false
+        },
+        {
+          "id": 230,
+          "name": "Hyporoi",
+          "shiny": false
+        },
+        {
+          "id": 232,
+          "name": "Donphan",
+          "shiny": false
+        },
+        {
+          "id": 238,
+          "name": "Lippouti",
+          "shiny": false
+        },
+        {
+          "id": 349,
+          "name": "Barpau",
+          "shiny": false
+        },
+        {
+          "id": 415,
+          "name": "Apitrini",
+          "shiny": false
+        },
+        {
+          "id": 437,
+          "name": "Archéodong",
+          "shiny": false
+        },
+        {
+          "id": 469,
+          "name": "Yanmega",
+          "shiny": false
+        },
+        {
+          "id": 480,
+          "name": "Créhelf",
+          "shiny": false
+        }
+      ]
+    },
+    "699ebb03-66e9-45ed-8082-b6dad8d00298": {
+      "pseudo": "Dresseur_699ebb03",
+      "captures": []
+    },
+    "7c4bb313-cd9a-4ff0-9da7-78d78454325c": {
+      "pseudo": "Dresseur_7c4bb313",
+      "captures": [
+        {
+          "id": 16,
+          "name": "Roucool",
+          "shiny": false
+        },
+        {
+          "id": 26,
+          "name": "Raichu",
+          "shiny": false
+        },
+        {
+          "id": 42,
+          "name": "Nosferalto",
+          "shiny": false
+        },
+        {
+          "id": 62,
+          "name": "Tartard",
+          "shiny": false
+        },
+        {
+          "id": 82,
+          "name": "Magnéton",
+          "shiny": false
+        },
+        {
+          "id": 83,
+          "name": "Canarticho",
+          "shiny": false
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv",
+          "shiny": false
+        },
+        {
+          "id": 91,
+          "name": "Crustabri",
+          "shiny": false
+        },
+        {
+          "id": 101,
+          "name": "Électrode",
+          "shiny": false
+        },
+        {
+          "id": 106,
+          "name": "Kicklee",
+          "shiny": false
+        },
+        {
+          "id": 111,
+          "name": "Rhinocorne",
+          "shiny": false
+        },
+        {
+          "id": 112,
+          "name": "Rhinoféros",
+          "shiny": false
+        },
+        {
+          "id": 113,
+          "name": "Leveinard",
+          "shiny": false
+        },
+        {
+          "id": 116,
+          "name": "Hypotrempe",
+          "shiny": false
+        },
+        {
+          "id": 119,
+          "name": "Poissoroy",
+          "shiny": false
+        },
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 137,
+          "name": "Porygon",
+          "shiny": false
+        },
+        {
+          "id": 145,
+          "name": "Électhor",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 171,
+          "name": "Lanturn",
+          "shiny": false
+        },
+        {
+          "id": 196,
+          "name": "Mentali",
+          "shiny": false
+        },
+        {
+          "id": 217,
+          "name": "Ursaring",
+          "shiny": false
+        },
+        {
+          "id": 239,
+          "name": "Élekid",
+          "shiny": false
+        },
+        {
+          "id": 379,
+          "name": "Registeel",
+          "shiny": false
+        },
+        {
+          "id": 383,
+          "name": "Groudon",
+          "shiny": true
+        },
+        {
+          "id": 397,
+          "name": "Étourvol",
+          "shiny": false
+        },
+        {
+          "id": 470,
+          "name": "Phyllali",
+          "shiny": false
+        },
+        {
+          "id": 485,
+          "name": "Heatran",
+          "shiny": false
+        },
+        {
+          "id": 717,
+          "name": "Yveltal",
+          "shiny": false
+        }
+      ]
+    },
+    "7e0701d5-2440-49d5-aa10-a46eae02b428": {
+      "pseudo": "Dresseur_7e0701d5",
+      "captures": [
+        {
+          "id": 8,
+          "name": "Carabaffe",
+          "shiny": false
+        },
+        {
+          "id": 17,
+          "name": "Roucoups",
+          "shiny": false
+        },
+        {
+          "id": 18,
+          "name": "Roucarnage",
+          "shiny": false
+        },
+        {
+          "id": 29,
+          "name": "Nidoran♀",
+          "shiny": false
+        },
+        {
+          "id": 36,
+          "name": "Mélodelfe",
+          "shiny": false
+        },
+        {
+          "id": 39,
+          "name": "Rondoudou",
+          "shiny": false
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur",
+          "shiny": false
+        },
+        {
+          "id": 56,
+          "name": "Férosinge",
+          "shiny": false
+        },
+        {
+          "id": 63,
+          "name": "Abra",
+          "shiny": false
+        },
+        {
+          "id": 64,
+          "name": "Kadabra",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 70,
+          "name": "Boustiflor",
+          "shiny": false
+        },
+        {
+          "id": 73,
+          "name": "Tentacruel",
+          "shiny": false
+        },
+        {
+          "id": 81,
+          "name": "Magnéti",
+          "shiny": false
+        },
+        {
+          "id": 90,
+          "name": "Kokiyas",
+          "shiny": false
+        },
+        {
+          "id": 98,
+          "name": "Krabby",
+          "shiny": false
+        },
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": false
+        },
+        {
+          "id": 111,
+          "name": "Rhinocorne",
+          "shiny": false
+        },
+        {
+          "id": 112,
+          "name": "Rhinoféros",
+          "shiny": false
+        },
+        {
+          "id": 118,
+          "name": "Poissirène",
+          "shiny": false
+        },
+        {
+          "id": 128,
+          "name": "Tauros",
+          "shiny": false
+        },
+        {
+          "id": 130,
+          "name": "Léviator",
+          "shiny": false
+        },
+        {
+          "id": 131,
+          "name": "Lokhlass",
+          "shiny": false
+        },
+        {
+          "id": 136,
+          "name": "Pyroli",
+          "shiny": false
+        },
+        {
+          "id": 138,
+          "name": "Amonita",
+          "shiny": false
+        },
+        {
+          "id": 139,
+          "name": "Amonistar",
+          "shiny": false
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse",
+          "shiny": false
+        },
+        {
+          "id": 152,
+          "name": "Germignon",
+          "shiny": false
+        },
+        {
+          "id": 156,
+          "name": "Feurisson",
+          "shiny": false
+        },
+        {
+          "id": 163,
+          "name": "Hoothoot",
+          "shiny": false
+        },
+        {
+          "id": 167,
+          "name": "Mimigal",
+          "shiny": false
+        },
+        {
+          "id": 172,
+          "name": "Pichu",
+          "shiny": false
+        },
+        {
+          "id": 186,
+          "name": "Tarpaud",
+          "shiny": false
+        },
+        {
+          "id": 190,
+          "name": "Capumain",
+          "shiny": false
+        },
+        {
+          "id": 193,
+          "name": "Yanma",
+          "shiny": false
+        },
+        {
+          "id": 195,
+          "name": "Maraiste",
+          "shiny": false
+        },
+        {
+          "id": 205,
+          "name": "Foretress",
+          "shiny": false
+        },
+        {
+          "id": 213,
+          "name": "Caratroc",
+          "shiny": false
+        },
+        {
+          "id": 219,
+          "name": "Volcaropod",
+          "shiny": true
+        },
+        {
+          "id": 225,
+          "name": "Cadoizo",
+          "shiny": false
+        },
+        {
+          "id": 234,
+          "name": "Cerfrousse",
+          "shiny": false
+        },
+        {
+          "id": 241,
+          "name": "Écrémeuh",
+          "shiny": false
+        },
+        {
+          "id": 245,
+          "name": "Suicune",
+          "shiny": false
+        },
+        {
+          "id": 283,
+          "name": "Arakdo",
+          "shiny": false
+        },
+        {
+          "id": 387,
+          "name": "Tortipouss",
+          "shiny": false
+        },
+        {
+          "id": 400,
+          "name": "Castorno",
+          "shiny": false
+        },
+        {
+          "id": 480,
+          "name": "Créhelf",
+          "shiny": false
+        },
+        {
+          "id": 482,
+          "name": "Créfadet",
+          "shiny": false
+        },
+        {
+          "id": 492,
+          "name": "Shaymin",
+          "shiny": false
+        }
+      ]
+    },
+    "85e79457-2afc-41ff-aff9-b26448657bd8": {
+      "pseudo": "Dresseur_85e79457",
+      "captures": []
+    },
+    "8e857977-3580-4ceb-b409-6f9b64cd455f": {
+      "pseudo": "Dresseur_8e857977",
+      "captures": [
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 77,
+          "name": "Ponyta",
+          "shiny": false
+        },
+        {
+          "id": 230,
+          "name": "Hyporoi",
+          "shiny": false
+        },
+        {
+          "id": 237,
+          "name": "Kapoera",
+          "shiny": false
+        },
+        {
+          "id": 273,
+          "name": "Granipiot",
+          "shiny": false
+        },
+        {
+          "id": 287,
+          "name": "Parecool",
+          "shiny": false
+        },
+        {
+          "id": 309,
+          "name": "Dynavolt",
+          "shiny": false
+        },
+        {
+          "id": 342,
+          "name": "Colhomard",
+          "shiny": false
+        }
+      ]
+    },
+    "90d79fe4-fcd8-484b-bbb2-d14126dd3a50": {
+      "pseudo": "Dresseur_90d79fe4",
+      "captures": [
+        {
+          "id": 164,
+          "name": "Noarfang",
+          "shiny": false
+        }
+      ]
+    },
+    "92abbeae-64c7-41ed-a0a4-2fb9fa27fe06": {
+      "pseudo": "Dresseur_92abbeae",
+      "captures": []
+    },
+    "92d0d5c6-6eb7-40f1-8b1e-ea568b136eb8": {
+      "pseudo": "Dresseur_92d0d5c6",
+      "captures": [
+        {
+          "id": 9,
+          "name": "Tortank",
+          "shiny": false
+        },
+        {
+          "id": 10,
+          "name": "Chenipan",
+          "shiny": false
+        },
+        {
+          "id": 16,
+          "name": "Roucool",
+          "shiny": false
+        },
+        {
+          "id": 22,
+          "name": "Rapasdepic",
+          "shiny": false
+        },
+        {
+          "id": 37,
+          "name": "Goupix",
+          "shiny": false
+        },
+        {
+          "id": 38,
+          "name": "Feunard",
+          "shiny": false
+        },
+        {
+          "id": 49,
+          "name": "Aéromite",
+          "shiny": false
+        },
+        {
+          "id": 75,
+          "name": "Gravalanch",
+          "shiny": false
+        },
+        {
+          "id": 86,
+          "name": "Otaria",
+          "shiny": false
+        },
+        {
+          "id": 88,
+          "name": "Tadmorv",
+          "shiny": false
+        },
+        {
+          "id": 97,
+          "name": "Hypnomade",
+          "shiny": false
+        },
+        {
+          "id": 100,
+          "name": "Voltorbe",
+          "shiny": false
+        },
+        {
+          "id": 104,
+          "name": "Osselait",
+          "shiny": false
+        },
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 154,
+          "name": "Méganium",
+          "shiny": false
+        },
+        {
+          "id": 157,
+          "name": "Typhlosion",
+          "shiny": false
+        },
+        {
+          "id": 165,
+          "name": "Coxy",
+          "shiny": false
+        },
+        {
+          "id": 166,
+          "name": "Coxyclaque",
+          "shiny": false
+        },
+        {
+          "id": 191,
+          "name": "Tournegrin",
+          "shiny": false
+        },
+        {
+          "id": 195,
+          "name": "Maraiste",
+          "shiny": false
+        },
+        {
+          "id": 246,
+          "name": "Embrylex",
+          "shiny": false
+        },
+        {
+          "id": 318,
+          "name": "Carvanha",
+          "shiny": false
+        }
+      ]
+    },
+    "9662837c-5017-4013-8cb4-f5eea2159f13": {
+      "pseudo": "Dresseur_9662837c",
+      "captures": [
+        {
+          "id": 491,
+          "name": "Darkrai",
+          "shiny": false
+        }
+      ]
+    },
+    "98c37fe1-514b-4158-81a6-6510db5f1dc9": {
+      "pseudo": "Dresseur_98c37fe1",
+      "captures": []
+    },
+    "9cf1e751-94cd-45c9-9fd8-4432b3a0409f": {
+      "pseudo": "Dresseur_9cf1e751",
+      "captures": [
+        {
+          "id": 431,
+          "name": "Chaglam",
+          "shiny": false
+        }
+      ]
+    },
+    "9d500298-006b-44b5-98e1-a06e406adf73": {
+      "pseudo": "Dresseur_9d500298",
+      "captures": [
+        {
+          "id": 19,
+          "name": "Rattata",
+          "shiny": false
+        },
+        {
+          "id": 21,
+          "name": "Piafabec",
+          "shiny": false
+        },
+        {
+          "id": 49,
+          "name": "Aéromite",
+          "shiny": false
+        },
+        {
+          "id": 56,
+          "name": "Férosinge",
+          "shiny": false
+        },
+        {
+          "id": 67,
+          "name": "Machopeur",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 81,
+          "name": "Magnéti",
+          "shiny": false
+        },
+        {
+          "id": 84,
+          "name": "Doduo",
+          "shiny": false
+        },
+        {
+          "id": 87,
+          "name": "Lamantine",
+          "shiny": false
+        },
+        {
+          "id": 90,
+          "name": "Kokiyas",
+          "shiny": false
+        },
+        {
+          "id": 94,
+          "name": "Ectoplasma",
+          "shiny": false
+        },
+        {
+          "id": 95,
+          "name": "Onix",
+          "shiny": false
+        },
+        {
+          "id": 97,
+          "name": "Hypnomade",
+          "shiny": false
+        },
+        {
+          "id": 102,
+          "name": "Nœunœuf",
+          "shiny": false
+        },
+        {
+          "id": 106,
+          "name": "Kicklee",
+          "shiny": false
+        },
+        {
+          "id": 107,
+          "name": "Tygnon",
+          "shiny": false
+        },
+        {
+          "id": 109,
+          "name": "Smogo",
+          "shiny": false
+        },
+        {
+          "id": 110,
+          "name": "Smogogo",
+          "shiny": false
+        },
+        {
+          "id": 118,
+          "name": "Poissirène",
+          "shiny": false
+        },
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 126,
+          "name": "Magmar",
+          "shiny": false
+        },
+        {
+          "id": 135,
+          "name": "Voltali",
+          "shiny": false
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 155,
+          "name": "Héricendre",
+          "shiny": false
+        },
+        {
+          "id": 157,
+          "name": "Typhlosion",
+          "shiny": false
+        },
+        {
+          "id": 165,
+          "name": "Coxy",
+          "shiny": false
+        },
+        {
+          "id": 166,
+          "name": "Coxyclaque",
+          "shiny": false
+        },
+        {
+          "id": 170,
+          "name": "Loupio",
+          "shiny": false
+        },
+        {
+          "id": 173,
+          "name": "Mélo",
+          "shiny": false
+        },
+        {
+          "id": 180,
+          "name": "Lainergie",
+          "shiny": false
+        },
+        {
+          "id": 187,
+          "name": "Granivol",
+          "shiny": false
+        },
+        {
+          "id": 198,
+          "name": "Cornèbre",
+          "shiny": false
+        },
+        {
+          "id": 199,
+          "name": "Roigada",
+          "shiny": false
+        },
+        {
+          "id": 202,
+          "name": "Qulbutoké",
+          "shiny": false
+        },
+        {
+          "id": 203,
+          "name": "Girafarig",
+          "shiny": false
+        },
+        {
+          "id": 207,
+          "name": "Scorplane",
+          "shiny": false
+        },
+        {
+          "id": 215,
+          "name": "Farfuret",
+          "shiny": false
+        },
+        {
+          "id": 216,
+          "name": "Teddiursa",
+          "shiny": false
+        },
+        {
+          "id": 221,
+          "name": "Cochignon",
+          "shiny": false
+        },
+        {
+          "id": 222,
+          "name": "Corayon",
+          "shiny": false
+        },
+        {
+          "id": 226,
+          "name": "Démanta",
+          "shiny": false
+        },
+        {
+          "id": 227,
+          "name": "Airmure",
+          "shiny": true
+        },
+        {
+          "id": 238,
+          "name": "Lippouti",
+          "shiny": false
+        },
+        {
+          "id": 242,
+          "name": "Leuphorie",
+          "shiny": false
+        },
+        {
+          "id": 246,
+          "name": "Embrylex",
+          "shiny": false
+        },
+        {
+          "id": 259,
+          "name": "Flobio",
+          "shiny": false
+        },
+        {
+          "id": 266,
+          "name": "Armulys",
+          "shiny": false
+        },
+        {
+          "id": 268,
+          "name": "Blindalys",
+          "shiny": false
+        },
+        {
+          "id": 277,
+          "name": "Hélédelle",
+          "shiny": false
+        },
+        {
+          "id": 305,
+          "name": "Galegon",
+          "shiny": false
+        },
+        {
+          "id": 330,
+          "name": "Libégon",
+          "shiny": false
+        },
+        {
+          "id": 332,
+          "name": "Cacturne",
+          "shiny": false
+        },
+        {
+          "id": 362,
+          "name": "Onigali",
+          "shiny": false
+        },
+        {
+          "id": 421,
+          "name": "Ceriflor",
+          "shiny": false
+        },
+        {
+          "id": 422,
+          "name": "Sancoki",
+          "shiny": false
+        },
+        {
+          "id": 423,
+          "name": "Tritosor",
+          "shiny": false
+        },
+        {
+          "id": 428,
+          "name": "Lockpin",
+          "shiny": false
+        },
+        {
+          "id": 460,
+          "name": "Blizzaroi",
+          "shiny": false
+        },
+        {
+          "id": 561,
+          "name": "Cryptero",
+          "shiny": false
+        },
+        {
+          "id": 593,
+          "name": "Moyade",
+          "shiny": false
+        },
+        {
+          "id": 596,
+          "name": "Mygavolt",
+          "shiny": false
+        },
+        {
+          "id": 604,
+          "name": "Ohmassacre",
+          "shiny": false
+        },
+        {
+          "id": 624,
+          "name": "Scalpion",
+          "shiny": false
+        },
+        {
+          "id": 625,
+          "name": "Scalproie",
+          "shiny": false
+        },
+        {
+          "id": 629,
+          "name": "Vostourno",
+          "shiny": false
+        },
+        {
+          "id": 679,
+          "name": "Monorpale",
+          "shiny": false
+        },
+        {
+          "id": 682,
+          "name": "Fluvetin",
+          "shiny": false
+        },
+        {
+          "id": 710,
+          "name": "Pitrouille",
+          "shiny": false
+        },
+        {
+          "id": 794,
+          "name": "Mouscoto",
+          "shiny": false
+        },
+        {
+          "id": 819,
+          "name": "Rongourmand",
+          "shiny": false
+        },
+        {
+          "id": 827,
+          "name": "Goupilou",
+          "shiny": false
+        },
+        {
+          "id": 841,
+          "name": "Pomdrapi",
+          "shiny": false
+        },
+        {
+          "id": 842,
+          "name": "Dratatin",
+          "shiny": false
+        },
+        {
+          "id": 872,
+          "name": "Frissonille",
+          "shiny": false
+        },
+        {
+          "id": 878,
+          "name": "Charibari",
+          "shiny": false
+        },
+        {
+          "id": 884,
+          "name": "Duralugon",
+          "shiny": false
+        },
+        {
+          "id": 888,
+          "name": "Zacian",
+          "shiny": false
+        },
+        {
+          "id": 890,
+          "name": "Éthernatos",
+          "shiny": false
+        },
+        {
+          "id": 893,
+          "name": "Zarude",
+          "shiny": false
+        },
+        {
+          "id": 906,
+          "name": "Poussacha",
+          "shiny": false
+        },
+        {
+          "id": 913,
+          "name": "Canarbello",
+          "shiny": false
+        },
+        {
+          "id": 951,
+          "name": "Pimito",
+          "shiny": false
+        },
+        {
+          "id": 982,
+          "name": "Deusolourdo",
+          "shiny": false
+        },
+        {
+          "id": 990,
+          "name": "Roue-de-Fer",
+          "shiny": false
+        }
+      ]
+    },
+    "a099e626-9f85-49e5-b627-f92f114edbf4": {
+      "pseudo": "Dresseur_a099e626",
+      "captures": [
+        {
+          "id": 35,
+          "name": "Mélofée",
+          "shiny": false
+        },
+        {
+          "id": 234,
+          "name": "Cerfrousse",
+          "shiny": true
+        },
+        {
+          "id": 313,
+          "name": "Muciole",
+          "shiny": false
+        },
+        {
+          "id": 674,
+          "name": "Pandespiègle",
+          "shiny": false
+        },
+        {
+          "id": 999,
+          "name": "Mordudor",
+          "shiny": false
+        }
+      ]
+    },
+    "a59b5eef-2329-4afb-9f7e-7e455051956b": {
+      "pseudo": "Dresseur_a59b5eef",
+      "captures": []
+    },
+    "a7e6c1b2-194f-4a33-a0fb-adc6d9565509": {
+      "pseudo": "Dresseur_a7e6c1b2",
+      "captures": [
+        {
+          "id": 1,
+          "name": "Bulbizarre",
+          "shiny": false
+        },
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 5,
+          "name": "Reptincel",
+          "shiny": false
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu",
+          "shiny": false
+        },
+        {
+          "id": 7,
+          "name": "Carapuce",
+          "shiny": false
+        },
+        {
+          "id": 8,
+          "name": "Carabaffe",
+          "shiny": false
+        },
+        {
+          "id": 9,
+          "name": "Tortank",
+          "shiny": false
+        },
+        {
+          "id": 10,
+          "name": "Chenipan",
+          "shiny": false
+        },
+        {
+          "id": 11,
+          "name": "Chrysacier",
+          "shiny": false
+        },
+        {
+          "id": 12,
+          "name": "Papilusion",
+          "shiny": false
+        },
+        {
+          "id": 13,
+          "name": "Aspicot",
+          "shiny": false
+        },
+        {
+          "id": 14,
+          "name": "Coconfort",
+          "shiny": false
+        },
+        {
+          "id": 15,
+          "name": "Dardargnan",
+          "shiny": false
+        },
+        {
+          "id": 16,
+          "name": "Roucool",
+          "shiny": false
+        },
+        {
+          "id": 17,
+          "name": "Roucoups",
+          "shiny": false
+        },
+        {
+          "id": 18,
+          "name": "Roucarnage",
+          "shiny": false
+        },
+        {
+          "id": 20,
+          "name": "Rattatac",
+          "shiny": false
+        },
+        {
+          "id": 22,
+          "name": "Rapasdepic",
+          "shiny": false
+        },
+        {
+          "id": 23,
+          "name": "Abo",
+          "shiny": false
+        },
+        {
+          "id": 25,
+          "name": "Pikachu",
+          "shiny": false
+        },
+        {
+          "id": 32,
+          "name": "Nidoran♂",
+          "shiny": false
+        },
+        {
+          "id": 33,
+          "name": "Nidorino",
+          "shiny": false
+        },
+        {
+          "id": 37,
+          "name": "Goupix",
+          "shiny": false
+        },
+        {
+          "id": 43,
+          "name": "Mystherbe",
+          "shiny": false
+        },
+        {
+          "id": 45,
+          "name": "Rafflésia",
+          "shiny": false
+        },
+        {
+          "id": 46,
+          "name": "Paras",
+          "shiny": false
+        },
+        {
+          "id": 47,
+          "name": "Parasect",
+          "shiny": false
+        },
+        {
+          "id": 48,
+          "name": "Mimitoss",
+          "shiny": false
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur",
+          "shiny": false
+        },
+        {
+          "id": 52,
+          "name": "Miaouss",
+          "shiny": false
+        },
+        {
+          "id": 54,
+          "name": "Psykokwak",
+          "shiny": false
+        },
+        {
+          "id": 57,
+          "name": "Colossinge",
+          "shiny": false
+        },
+        {
+          "id": 58,
+          "name": "Caninos",
+          "shiny": false
+        },
+        {
+          "id": 63,
+          "name": "Abra",
+          "shiny": false
+        },
+        {
+          "id": 65,
+          "name": "Alakazam",
+          "shiny": false
+        },
+        {
+          "id": 66,
+          "name": "Machoc",
+          "shiny": false
+        },
+        {
+          "id": 68,
+          "name": "Mackogneur",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 70,
+          "name": "Boustiflor",
+          "shiny": false
+        },
+        {
+          "id": 75,
+          "name": "Gravalanch",
+          "shiny": false
+        },
+        {
+          "id": 78,
+          "name": "Galopa",
+          "shiny": false
+        },
+        {
+          "id": 79,
+          "name": "Ramoloss",
+          "shiny": false
+        },
+        {
+          "id": 80,
+          "name": "Flagadoss",
+          "shiny": false
+        },
+        {
+          "id": 81,
+          "name": "Magnéti",
+          "shiny": false
+        },
+        {
+          "id": 85,
+          "name": "Dodrio",
+          "shiny": false
+        },
+        {
+          "id": 88,
+          "name": "Tadmorv",
+          "shiny": false
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv",
+          "shiny": false
+        },
+        {
+          "id": 91,
+          "name": "Crustabri",
+          "shiny": false
+        },
+        {
+          "id": 92,
+          "name": "Fantominus",
+          "shiny": false
+        },
+        {
+          "id": 93,
+          "name": "Spectrum",
+          "shiny": false
+        },
+        {
+          "id": 94,
+          "name": "Ectoplasma",
+          "shiny": false
+        },
+        {
+          "id": 96,
+          "name": "Soporifik",
+          "shiny": false
+        },
+        {
+          "id": 97,
+          "name": "Hypnomade",
+          "shiny": false
+        },
+        {
+          "id": 99,
+          "name": "Krabboss",
+          "shiny": false
+        },
+        {
+          "id": 101,
+          "name": "Électrode",
+          "shiny": false
+        },
+        {
+          "id": 103,
+          "name": "Noadkoko",
+          "shiny": false
+        },
+        {
+          "id": 104,
+          "name": "Osselait",
+          "shiny": false
+        },
+        {
+          "id": 105,
+          "name": "Ossatueur",
+          "shiny": false
+        },
+        {
+          "id": 106,
+          "name": "Kicklee",
+          "shiny": false
+        },
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": false
+        },
+        {
+          "id": 110,
+          "name": "Smogogo",
+          "shiny": false
+        },
+        {
+          "id": 112,
+          "name": "Rhinoféros",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        },
+        {
+          "id": 115,
+          "name": "Kangourex",
+          "shiny": false
+        },
+        {
+          "id": 118,
+          "name": "Poissirène",
+          "shiny": false
+        },
+        {
+          "id": 123,
+          "name": "Insécateur",
+          "shiny": false
+        },
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 126,
+          "name": "Magmar",
+          "shiny": false
+        },
+        {
+          "id": 127,
+          "name": "Scarabrute",
+          "shiny": false
+        },
+        {
+          "id": 132,
+          "name": "Métamorph",
+          "shiny": false
+        },
+        {
+          "id": 133,
+          "name": "Évoli",
+          "shiny": false
+        },
+        {
+          "id": 138,
+          "name": "Amonita",
+          "shiny": false
+        },
+        {
+          "id": 139,
+          "name": "Amonistar",
+          "shiny": false
+        },
+        {
+          "id": 146,
+          "name": "Sulfura",
+          "shiny": false
+        },
+        {
+          "id": 147,
+          "name": "Minidraco",
+          "shiny": false
+        },
+        {
+          "id": 148,
+          "name": "Draco",
+          "shiny": false
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 152,
+          "name": "Germignon",
+          "shiny": false
+        },
+        {
+          "id": 153,
+          "name": "Macronium",
+          "shiny": false
+        },
+        {
+          "id": 154,
+          "name": "Méganium",
+          "shiny": false
+        },
+        {
+          "id": 172,
+          "name": "Pichu",
+          "shiny": false
+        },
+        {
+          "id": 191,
+          "name": "Tournegrin",
+          "shiny": false
+        },
+        {
+          "id": 193,
+          "name": "Yanma",
+          "shiny": false
+        },
+        {
+          "id": 198,
+          "name": "Cornèbre",
+          "shiny": false
+        },
+        {
+          "id": 200,
+          "name": "Feuforêve",
+          "shiny": false
+        },
+        {
+          "id": 208,
+          "name": "Steelix",
+          "shiny": false
+        },
+        {
+          "id": 210,
+          "name": "Granbull",
+          "shiny": false
+        },
+        {
+          "id": 212,
+          "name": "Cizayox",
+          "shiny": false
+        },
+        {
+          "id": 219,
+          "name": "Volcaropod",
+          "shiny": false
+        },
+        {
+          "id": 220,
+          "name": "Marcacrin",
+          "shiny": false
+        },
+        {
+          "id": 221,
+          "name": "Cochignon",
+          "shiny": false
+        },
+        {
+          "id": 229,
+          "name": "Démolosse",
+          "shiny": false
+        },
+        {
+          "id": 231,
+          "name": "Phanpy",
+          "shiny": false
+        },
+        {
+          "id": 233,
+          "name": "Porygon2",
+          "shiny": false
+        },
+        {
+          "id": 235,
+          "name": "Queulorior",
+          "shiny": false
+        },
+        {
+          "id": 240,
+          "name": "Magby",
+          "shiny": false
+        },
+        {
+          "id": 241,
+          "name": "Écrémeuh",
+          "shiny": false
+        },
+        {
+          "id": 242,
+          "name": "Leuphorie",
+          "shiny": false
+        },
+        {
+          "id": 243,
+          "name": "Raikou",
+          "shiny": false
+        },
+        {
+          "id": 245,
+          "name": "Suicune",
+          "shiny": false
+        },
+        {
+          "id": 247,
+          "name": "Ymphect",
+          "shiny": false
+        },
+        {
+          "id": 249,
+          "name": "Lugia",
+          "shiny": false
+        },
+        {
+          "id": 253,
+          "name": "Massko",
+          "shiny": false
+        },
+        {
+          "id": 254,
+          "name": "Jungko",
+          "shiny": true
+        },
+        {
+          "id": 288,
+          "name": "Vigoroth",
+          "shiny": false
+        },
+        {
+          "id": 310,
+          "name": "Elecsprint",
+          "shiny": false
+        },
+        {
+          "id": 312,
+          "name": "Négapi",
+          "shiny": false
+        },
+        {
+          "id": 352,
+          "name": "Kecleon",
+          "shiny": false
+        },
+        {
+          "id": 366,
+          "name": "Coquiperl",
+          "shiny": false
+        },
+        {
+          "id": 373,
+          "name": "Drattak",
+          "shiny": false
+        },
+        {
+          "id": 382,
+          "name": "Kyogre",
+          "shiny": false
+        },
+        {
+          "id": 388,
+          "name": "Boskara",
+          "shiny": false
+        },
+        {
+          "id": 391,
+          "name": "Chimpenfeu",
+          "shiny": false
+        },
+        {
+          "id": 398,
+          "name": "Étouraptor",
+          "shiny": false
+        },
+        {
+          "id": 409,
+          "name": "Charkos",
+          "shiny": false
+        },
+        {
+          "id": 429,
+          "name": "Magirêve",
+          "shiny": false
+        },
+        {
+          "id": 445,
+          "name": "Carchacrok",
+          "shiny": false
+        },
+        {
+          "id": 447,
+          "name": "Riolu",
+          "shiny": false
+        },
+        {
+          "id": 459,
+          "name": "Blizzi",
+          "shiny": false
+        },
+        {
+          "id": 473,
+          "name": "Mammochon",
+          "shiny": false
+        },
+        {
+          "id": 490,
+          "name": "Manaphy",
+          "shiny": false
+        },
+        {
+          "id": 495,
+          "name": "Vipélierre",
+          "shiny": false
+        },
+        {
+          "id": 596,
+          "name": "Mygavolt",
+          "shiny": false
+        },
+        {
+          "id": 633,
+          "name": "Solochi",
+          "shiny": false
+        },
+        {
+          "id": 678,
+          "name": "Mistigrix",
+          "shiny": false
+        },
+        {
+          "id": 690,
+          "name": "Venalgue",
+          "shiny": false
+        },
+        {
+          "id": 726,
+          "name": "Matoufeu",
+          "shiny": false
+        },
+        {
+          "id": 778,
+          "name": "Mimiqui",
+          "shiny": false
+        },
+        {
+          "id": 833,
+          "name": "Khélocrok",
+          "shiny": false
+        },
+        {
+          "id": 874,
+          "name": "Dolman",
+          "shiny": false
+        }
+      ]
+    },
+    "aa8db94b-6c58-4168-8a87-baa75cdb65bf": {
+      "pseudo": "Dresseur_aa8db94b",
+      "captures": [
+        {
+          "id": 4,
+          "name": "Salamèche",
+          "shiny": false
+        },
+        {
+          "id": 33,
+          "name": "Nidorino",
+          "shiny": false
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur",
+          "shiny": false
+        },
+        {
+          "id": 56,
+          "name": "Férosinge",
+          "shiny": false
+        },
+        {
+          "id": 58,
+          "name": "Caninos",
+          "shiny": false
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "shiny": false
+        },
+        {
+          "id": 100,
+          "name": "Krabboss",
+          "shiny": false
+        },
+        {
+          "id": 124,
+          "name": "Insécateur",
+          "shiny": false
+        },
+        {
+          "id": 154,
+          "name": "Macronium",
+          "shiny": false
+        },
+        {
+          "id": 175,
+          "name": "Togepi",
+          "shiny": false
+        },
+        {
+          "id": 183,
+          "name": "Joliflor",
+          "shiny": false
+        },
+        {
+          "id": 230,
+          "name": "Démolosse",
+          "shiny": false
+        },
+        {
+          "id": 240,
+          "name": "Élekid",
+          "shiny": false
+        },
+        {
+          "id": 274,
+          "name": "Granipiot",
+          "shiny": false
+        },
+        {
+          "id": 393,
+          "name": "Simiabraz",
+          "shiny": false
+        },
+        {
+          "id": 400,
+          "name": "Castorno",
+          "shiny": false
+        },
+        {
+          "id": 895,
+          "name": "Regidrago",
+          "shiny": false
+        }
+      ]
+    },
+    "ad5ca67f-dd1f-4a08-a3c3-352f8e174f66": {
+      "pseudo": "Dresseur_ad5ca67f",
+      "captures": [
+        {
+          "id": 289,
+          "name": "Monaflèmit",
+          "shiny": false
+        }
+      ]
+    },
+    "b4dc5335-0051-4002-b5c5-b2b6210b3482": {
+      "pseudo": "Dresseur_b4dc5335",
+      "captures": [
+        {
+          "id": 64,
+          "name": "Kadabra",
+          "shiny": false
+        },
+        {
+          "id": 409,
+          "name": "Charkos",
+          "shiny": false
+        }
+      ]
+    },
+    "b9c497af-cf91-43a9-a425-812d22636eff": {
+      "pseudo": "Dresseur_b9c497af",
+      "captures": [
+        {
+          "id": 84,
+          "name": "Doduo",
+          "shiny": false
+        },
+        {
+          "id": 139,
+          "name": "Amonistar",
+          "shiny": false
+        },
+        {
+          "id": 178,
+          "name": "Xatu",
+          "shiny": true
+        },
+        {
+          "id": 255,
+          "name": "Poussifeu",
+          "shiny": false
+        },
+        {
+          "id": 261,
+          "name": "Medhyena",
+          "shiny": false
+        },
+        {
+          "id": 313,
+          "name": "Muciole",
+          "shiny": false
+        },
+        {
+          "id": 331,
+          "name": "Cacnea",
+          "shiny": false
+        },
+        {
+          "id": 343,
+          "name": "Balbuto",
+          "shiny": false
+        }
+      ]
+    },
+    "badaef74-f248-412f-b993-8dd8667cdefe": {
+      "pseudo": "Dresseur_badaef74",
+      "captures": [
+        {
+          "id": 12,
+          "name": "Papilusion",
+          "shiny": false
+        },
+        {
+          "id": 351,
+          "name": "Morphéo",
+          "shiny": false
+        }
+      ]
+    },
+    "de57c107-2dde-4309-89d3-2cc9c25b8e1f": {
+      "pseudo": "Dresseur_de57c107",
+      "captures": []
+    },
+    "e2558626-2b62-41a4-ae05-291fe97af457": {
+      "pseudo": "Dresseur_e2558626",
+      "captures": []
+    },
+    "e8bc5634-29a9-4282-b0b6-670952ba3347": {
+      "pseudo": "Dresseur_e8bc5634",
+      "captures": [
+        {
+          "id": 1,
+          "name": "Bulbizarre",
+          "shiny": false
+        },
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": false
+        },
+        {
+          "id": 9,
+          "name": "Tortank",
+          "shiny": false
+        },
+        {
+          "id": 16,
+          "name": "Roucool",
+          "shiny": false
+        },
+        {
+          "id": 17,
+          "name": "Roucoups",
+          "shiny": false
+        },
+        {
+          "id": 22,
+          "name": "Rapasdepic",
+          "shiny": false
+        },
+        {
+          "id": 32,
+          "name": "Nidoran♂",
+          "shiny": false
+        },
+        {
+          "id": 33,
+          "name": "Nidorino",
+          "shiny": false
+        },
+        {
+          "id": 35,
+          "name": "Mélofée",
+          "shiny": false
+        },
+        {
+          "id": 43,
+          "name": "Mystherbe",
+          "shiny": false
+        },
+        {
+          "id": 47,
+          "name": "Parasect",
+          "shiny": false
+        },
+        {
+          "id": 54,
+          "name": "Psykokwak",
+          "shiny": false
+        },
+        {
+          "id": 55,
+          "name": "Akwakwak",
+          "shiny": false
+        },
+        {
+          "id": 60,
+          "name": "Ptitard",
+          "shiny": false
+        },
+        {
+          "id": 61,
+          "name": "Têtarte",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 72,
+          "name": "Tentacool",
+          "shiny": false
+        },
+        {
+          "id": 79,
+          "name": "Ramoloss",
+          "shiny": false
+        },
+        {
+          "id": 82,
+          "name": "Magnéton",
+          "shiny": false
+        },
+        {
+          "id": 86,
+          "name": "Otaria",
+          "shiny": false
+        },
+        {
+          "id": 92,
+          "name": "Fantominus",
+          "shiny": false
+        },
+        {
+          "id": 94,
+          "name": "Ectoplasma",
+          "shiny": false
+        },
+        {
+          "id": 109,
+          "name": "Smogo",
+          "shiny": false
+        },
+        {
+          "id": 110,
+          "name": "Smogogo",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        },
+        {
+          "id": 120,
+          "name": "Stari",
+          "shiny": false
+        },
+        {
+          "id": 121,
+          "name": "Staross",
+          "shiny": false
+        },
+        {
+          "id": 138,
+          "name": "Amonita",
+          "shiny": false
+        }
+      ]
+    },
+    "f6f53a4b-f6e5-47ed-96bf-6914e07b993c": {
+      "pseudo": "Dresseur_f6f53a4b",
+      "captures": [
+        {
+          "id": 1,
+          "name": "Bulbizarre",
+          "shiny": false
+        },
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": false
+        },
+        {
+          "id": 3,
+          "name": "Florizarre",
+          "shiny": false
+        },
+        {
+          "id": 4,
+          "name": "Salamèche",
+          "shiny": false
+        },
+        {
+          "id": 5,
+          "name": "Reptincel",
+          "shiny": false
+        },
+        {
+          "id": 6,
+          "name": "Dracaufeu",
+          "shiny": false
+        },
+        {
+          "id": 12,
+          "name": "Papilusion",
+          "shiny": false
+        },
+        {
+          "id": 17,
+          "name": "Roucoups",
+          "shiny": false
+        },
+        {
+          "id": 22,
+          "name": "Rapasdepic",
+          "shiny": false
+        },
+        {
+          "id": 23,
+          "name": "Abo",
+          "shiny": false
+        },
+        {
+          "id": 25,
+          "name": "Pikachu",
+          "shiny": false
+        },
+        {
+          "id": 26,
+          "name": "Raichu",
+          "shiny": false
+        },
+        {
+          "id": 27,
+          "name": "Sabelette",
+          "shiny": false
+        },
+        {
+          "id": 29,
+          "name": "Nidoran♀",
+          "shiny": false
+        },
+        {
+          "id": 31,
+          "name": "Nidoqueen",
+          "shiny": true
+        },
+        {
+          "id": 34,
+          "name": "Nidoking",
+          "shiny": false
+        },
+        {
+          "id": 37,
+          "name": "Goupix",
+          "shiny": false
+        },
+        {
+          "id": 38,
+          "name": "Feunard",
+          "shiny": false
+        },
+        {
+          "id": 43,
+          "name": "Mystherbe",
+          "shiny": false
+        },
+        {
+          "id": 44,
+          "name": "Ortide",
+          "shiny": false
+        },
+        {
+          "id": 45,
+          "name": "Rafflésia",
+          "shiny": false
+        },
+        {
+          "id": 46,
+          "name": "Paras",
+          "shiny": false
+        },
+        {
+          "id": 51,
+          "name": "Triopikeur",
+          "shiny": false
+        },
+        {
+          "id": 54,
+          "name": "Psykokwak",
+          "shiny": false
+        },
+        {
+          "id": 55,
+          "name": "Akwakwak",
+          "shiny": false
+        },
+        {
+          "id": 56,
+          "name": "Férosinge",
+          "shiny": false
+        },
+        {
+          "id": 58,
+          "name": "Caninos",
+          "shiny": false
+        },
+        {
+          "id": 59,
+          "name": "Arcanin",
+          "shiny": false
+        },
+        {
+          "id": 61,
+          "name": "Têtarte",
+          "shiny": false
+        },
+        {
+          "id": 63,
+          "name": "Abra",
+          "shiny": false
+        },
+        {
+          "id": 65,
+          "name": "Alakazam",
+          "shiny": false
+        },
+        {
+          "id": 69,
+          "name": "Chétiflor",
+          "shiny": false
+        },
+        {
+          "id": 73,
+          "name": "Tentacruel",
+          "shiny": false
+        },
+        {
+          "id": 78,
+          "name": "Galopa",
+          "shiny": false
+        },
+        {
+          "id": 79,
+          "name": "Ramoloss",
+          "shiny": false
+        },
+        {
+          "id": 83,
+          "name": "Canarticho",
+          "shiny": false
+        },
+        {
+          "id": 85,
+          "name": "Dodrio",
+          "shiny": false
+        },
+        {
+          "id": 86,
+          "name": "Otaria",
+          "shiny": false
+        },
+        {
+          "id": 88,
+          "name": "Tadmorv",
+          "shiny": false
+        },
+        {
+          "id": 89,
+          "name": "Grotadmorv",
+          "shiny": false
+        },
+        {
+          "id": 90,
+          "name": "Kokiyas",
+          "shiny": false
+        },
+        {
+          "id": 93,
+          "name": "Spectrum",
+          "shiny": false
+        },
+        {
+          "id": 96,
+          "name": "Soporifik",
+          "shiny": false
+        },
+        {
+          "id": 98,
+          "name": "Krabby",
+          "shiny": false
+        },
+        {
+          "id": 100,
+          "name": "Voltorbe",
+          "shiny": false
+        },
+        {
+          "id": 107,
+          "name": "Tygnon",
+          "shiny": false
+        },
+        {
+          "id": 108,
+          "name": "Excelangue",
+          "shiny": false
+        },
+        {
+          "id": 113,
+          "name": "Leveinard",
+          "shiny": false
+        },
+        {
+          "id": 114,
+          "name": "Saquedeneu",
+          "shiny": false
+        },
+        {
+          "id": 118,
+          "name": "Poissirène",
+          "shiny": false
+        },
+        {
+          "id": 120,
+          "name": "Stari",
+          "shiny": false
+        },
+        {
+          "id": 122,
+          "name": "M. Mime",
+          "shiny": false
+        },
+        {
+          "id": 124,
+          "name": "Lippoutou",
+          "shiny": false
+        },
+        {
+          "id": 126,
+          "name": "Magmar",
+          "shiny": false
+        },
+        {
+          "id": 130,
+          "name": "Léviator",
+          "shiny": false
+        },
+        {
+          "id": 132,
+          "name": "Métamorph",
+          "shiny": false
+        },
+        {
+          "id": 133,
+          "name": "Évoli",
+          "shiny": false
+        },
+        {
+          "id": 136,
+          "name": "Pyroli",
+          "shiny": false
+        },
+        {
+          "id": 140,
+          "name": "Kabuto",
+          "shiny": false
+        },
+        {
+          "id": 142,
+          "name": "Ptéra",
+          "shiny": false
+        },
+        {
+          "id": 143,
+          "name": "Ronflex",
+          "shiny": false
+        },
+        {
+          "id": 144,
+          "name": "Artikodin",
+          "shiny": false
+        },
+        {
+          "id": 145,
+          "name": "Électhor",
+          "shiny": false
+        },
+        {
+          "id": 146,
+          "name": "Sulfura",
+          "shiny": false
+        },
+        {
+          "id": 147,
+          "name": "Minidraco",
+          "shiny": false
+        },
+        {
+          "id": 148,
+          "name": "Draco",
+          "shiny": false
+        },
+        {
+          "id": 149,
+          "name": "Dracolosse",
+          "shiny": false
+        },
+        {
+          "id": 150,
+          "name": "Mewtwo",
+          "shiny": false
+        },
+        {
+          "id": 151,
+          "name": "Mew",
+          "shiny": false
+        },
+        {
+          "id": 154,
+          "name": "Méganium",
+          "shiny": false
+        },
+        {
+          "id": 155,
+          "name": "Héricendre",
+          "shiny": false
+        },
+        {
+          "id": 156,
+          "name": "Feurisson",
+          "shiny": false
+        },
+        {
+          "id": 159,
+          "name": "Crocrodil",
+          "shiny": false
+        },
+        {
+          "id": 160,
+          "name": "Aligatueur",
+          "shiny": false
+        },
+        {
+          "id": 161,
+          "name": "Fouinette",
+          "shiny": false
+        },
+        {
+          "id": 164,
+          "name": "Noarfang",
+          "shiny": false
+        },
+        {
+          "id": 167,
+          "name": "Mimigal",
+          "shiny": false
+        },
+        {
+          "id": 175,
+          "name": "Togepi",
+          "shiny": false
+        },
+        {
+          "id": 178,
+          "name": "Xatu",
+          "shiny": false
+        },
+        {
+          "id": 179,
+          "name": "Wattouat",
+          "shiny": false
+        },
+        {
+          "id": 180,
+          "name": "Lainergie",
+          "shiny": false
+        },
+        {
+          "id": 181,
+          "name": "Pharamp",
+          "shiny": false
+        },
+        {
+          "id": 182,
+          "name": "Joliflor",
+          "shiny": false
+        },
+        {
+          "id": 186,
+          "name": "Tarpaud",
+          "shiny": false
+        },
+        {
+          "id": 190,
+          "name": "Capumain",
+          "shiny": false
+        },
+        {
+          "id": 193,
+          "name": "Yanma",
+          "shiny": true
+        },
+        {
+          "id": 194,
+          "name": "Axoloto",
+          "shiny": false
+        },
+        {
+          "id": 196,
+          "name": "Mentali",
+          "shiny": false
+        },
+        {
+          "id": 201,
+          "name": "Zarbi",
+          "shiny": false
+        },
+        {
+          "id": 206,
+          "name": "Insolourdo",
+          "shiny": false
+        },
+        {
+          "id": 213,
+          "name": "Caratroc",
+          "shiny": false
+        },
+        {
+          "id": 215,
+          "name": "Farfuret",
+          "shiny": false
+        },
+        {
+          "id": 217,
+          "name": "Ursaring",
+          "shiny": false
+        },
+        {
+          "id": 219,
+          "name": "Volcaropod",
+          "shiny": true
+        },
+        {
+          "id": 222,
+          "name": "Corayon",
+          "shiny": false
+        },
+        {
+          "id": 223,
+          "name": "Rémoraid",
+          "shiny": false
+        },
+        {
+          "id": 224,
+          "name": "Octillery",
+          "shiny": false
+        },
+        {
+          "id": 227,
+          "name": "Airmure",
+          "shiny": false
+        },
+        {
+          "id": 229,
+          "name": "Démolosse",
+          "shiny": false
+        },
+        {
+          "id": 231,
+          "name": "Phanpy",
+          "shiny": false
+        },
+        {
+          "id": 233,
+          "name": "Porygon2",
+          "shiny": false
+        },
+        {
+          "id": 234,
+          "name": "Cerfrousse",
+          "shiny": false
+        },
+        {
+          "id": 235,
+          "name": "Queulorior",
+          "shiny": false
+        },
+        {
+          "id": 237,
+          "name": "Kapoera",
+          "shiny": false
+        },
+        {
+          "id": 241,
+          "name": "Écrémeuh",
+          "shiny": false
+        },
+        {
+          "id": 244,
+          "name": "Entei",
+          "shiny": false
+        },
+        {
+          "id": 249,
+          "name": "Lugia",
+          "shiny": false
+        },
+        {
+          "id": 252,
+          "name": "Arcko",
+          "shiny": false
+        },
+        {
+          "id": 267,
+          "name": "Charmillon",
+          "shiny": true
+        },
+        {
+          "id": 271,
+          "name": "Lombre",
+          "shiny": false
+        },
+        {
+          "id": 272,
+          "name": "Ludicolo",
+          "shiny": false
+        },
+        {
+          "id": 289,
+          "name": "Monaflèmit",
+          "shiny": false
+        },
+        {
+          "id": 301,
+          "name": "Delcatty",
+          "shiny": false
+        },
+        {
+          "id": 302,
+          "name": "Ténéfix",
+          "shiny": false
+        },
+        {
+          "id": 303,
+          "name": "Mysdibule",
+          "shiny": false
+        },
+        {
+          "id": 306,
+          "name": "Galeking",
+          "shiny": false
+        },
+        {
+          "id": 321,
+          "name": "Wailord",
+          "shiny": false
+        },
+        {
+          "id": 335,
+          "name": "Mangriff",
+          "shiny": false
+        },
+        {
+          "id": 344,
+          "name": "Kaorine",
+          "shiny": false
+        },
+        {
+          "id": 366,
+          "name": "Coquiperl",
+          "shiny": false
+        },
+        {
+          "id": 374,
+          "name": "Terhal",
+          "shiny": false
+        },
+        {
+          "id": 376,
+          "name": "Métalosse",
+          "shiny": false
+        },
+        {
+          "id": 377,
+          "name": "Regirock",
+          "shiny": false
+        },
+        {
+          "id": 386,
+          "name": "Deoxys",
+          "shiny": false
+        },
+        {
+          "id": 398,
+          "name": "Étouraptor",
+          "shiny": false
+        },
+        {
+          "id": 428,
+          "name": "Lockpin",
+          "shiny": false
+        },
+        {
+          "id": 447,
+          "name": "Riolu",
+          "shiny": false
+        },
+        {
+          "id": 457,
+          "name": "Lumineon",
+          "shiny": false
+        },
+        {
+          "id": 470,
+          "name": "Phyllali",
+          "shiny": false
+        },
+        {
+          "id": 474,
+          "name": "Porygon-Z",
+          "shiny": false
+        },
+        {
+          "id": 488,
+          "name": "Cresselia",
+          "shiny": false
+        },
+        {
+          "id": 491,
+          "name": "Darkrai",
+          "shiny": false
+        },
+        {
+          "id": 492,
+          "name": "Shaymin",
+          "shiny": false
+        },
+        {
+          "id": 510,
+          "name": "Léopardus",
+          "shiny": false
+        },
+        {
+          "id": 585,
+          "name": "Vivaldaim",
+          "shiny": false
+        },
+        {
+          "id": 600,
+          "name": "Clic",
+          "shiny": false
+        },
+        {
+          "id": 716,
+          "name": "Xerneas",
+          "shiny": false
+        },
+        {
+          "id": 766,
+          "name": "Quartermac",
+          "shiny": false
+        },
+        {
+          "id": 833,
+          "name": "Khélocrok",
+          "shiny": false
+        },
+        {
+          "id": 838,
+          "name": "Wagomine",
+          "shiny": false
+        },
+        {
+          "id": 847,
+          "name": "Hastacuda",
+          "shiny": false
+        },
+        {
+          "id": 896,
+          "name": "Blizzeval",
+          "shiny": false
+        },
+        {
+          "id": 930,
+          "name": "Arboliva",
+          "shiny": false
+        },
+        {
+          "id": 939,
+          "name": "Ampibidou",
+          "shiny": false
+        },
+        {
+          "id": 962,
+          "name": "Lestombaile",
+          "shiny": false
+        },
+        {
+          "id": 972,
+          "name": "Tomberro",
+          "shiny": false
+        }
+      ]
+    },
+    "f7e058f2-ad90-45e2-b9ad-7f4a5644169a": {
+      "pseudo": "Dresseur_f7e058f2",
+      "captures": [
+        {
+          "id": 46,
+          "name": "Paras",
+          "shiny": false
+        }
+      ]
+    },
+    "fad800cf-255e-444c-be5f-b936ab61696f": {
+      "pseudo": "Dresseur_fad800cf",
+      "captures": [
+        {
+          "id": 109,
+          "name": "Smogo",
+          "shiny": false
+        },
+        {
+          "id": 144,
+          "name": "Artikodin",
+          "shiny": false
+        },
+        {
+          "id": 200,
+          "name": "Feuforêve",
+          "shiny": false
+        },
+        {
+          "id": 239,
+          "name": "Élekid",
+          "shiny": false
+        }
+      ]
+    },
+    "fe4f4fa9-b691-43bb-8017-0988bc33ceff": {
+      "pseudo": "Dresseur_fe4f4fa9",
+      "captures": [
+        {
+          "id": 125,
+          "name": "Élektek",
+          "shiny": false
+        },
+        {
+          "id": 348,
+          "name": "Armaldo",
           "shiny": false
         }
       ]

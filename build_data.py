@@ -3,8 +3,8 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-PLAYERS_DIR = Path(r"D:\Streaming\Pokedex MixItUp\Pokedex\Viewers\players")
-PSEUDOS_FILE = Path(r"D:\Streaming\Pokedex MixItUp\Pokedex\pseudos.json")
+PLAYERS_DIR = Path(r"D:\Streaming\Pokedex MixItUp\Pokedex\Viewers")
+PSEUDOS_FILE = Path(r"D:\Streaming\Pokedex MixItUp\Pokedex\pseudos.csv")
 OUT_JSON = Path(r"D:\Streaming\Pokedex MixItUp\Pokedex\data.json")
 
 SHINY_RE = re.compile(r"\bshiny\b", re.IGNORECASE)
@@ -13,8 +13,14 @@ SHINY_RE = re.compile(r"\bshiny\b", re.IGNORECASE)
 def load_pseudos() -> dict[str, str]:
     if not PSEUDOS_FILE.exists():
         return {}
-    data = json.loads(PSEUDOS_FILE.read_text(encoding="utf-8-sig"))
-    return {str(k): str(v) for k, v in data.items()}
+    pseudos: dict[str, str] = {}
+    for raw in PSEUDOS_FILE.read_text(encoding="utf-8-sig", errors="replace").splitlines():
+        line = raw.strip()
+        if not line or ";" not in line:
+            continue
+        player_id, pseudo = line.split(";", 1)
+        pseudos[player_id.strip()] = pseudo.strip()
+    return pseudos
 
 
 def parse_player_file(path: Path) -> list[dict]:
