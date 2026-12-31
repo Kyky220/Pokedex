@@ -1,5 +1,5 @@
 {
-  "derniere_maj": "31/12/2026 15:59",
+  "derniere_maj": "31/12/2026 16:17",
   "dresseurs": {
     "0636dded-9dcb-4b05-9c24-94b0515d7e23": {
       "pseudo": "Dresseur_0636dded",
@@ -892,6 +892,11 @@
           "id": 1,
           "name": "Bulbizarre",
           "shiny": false
+        },
+        {
+          "id": 2,
+          "name": "Herbizarre",
+          "shiny": true
         },
         {
           "id": 3,
