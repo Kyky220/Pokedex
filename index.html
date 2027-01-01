@@ -806,20 +806,6 @@ const AVATAR_SIZE = 64; // Résolution interne du canvas (pixel art net)
         container.innerHTML = CROSS_SVG;
       }
     }
-    function renderAvatarInto(container, playerId) {
-      if (!container) return;
-      const entry = AVATARS?.players?.[playerId] || AVATARS?.default;
-      if (entry && entry.src && entry.placeholder !== "cross") {
-        const img = document.createElement("img");
-        img.src = entry.src;
-        img.alt = "Avatar dresseur";
-        img.onerror = () => { container.innerHTML = CROSS_SVG; };
-        container.innerHTML = "";
-        container.appendChild(img);
-      } else {
-        container.innerHTML = CROSS_SVG;
-      }
-    }
 
     document.getElementById("copyLinkBtn").addEventListener("click", async () => {
       if (!currentId) return;
