@@ -598,7 +598,6 @@
         const card = document.createElement("div");
         const rankClass = idx < 3 ? ` rank-${idx + 1}` : "";
         card.className = "lb-card" + rankClass + (id === currentId ? " active" : "");
-        card.className = "lb-card" + (id === currentId ? " active" : "");
         card.innerHTML =
           `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
           `<div class="lb-content">` +
