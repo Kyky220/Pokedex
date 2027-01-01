@@ -684,11 +684,13 @@
         if (matchedId && matchedId !== currentId) {
           selectTrainer(matchedId);
         }
+        updateEditAvatarButton();
       } catch (err) {
         console.error("Twitch auth error:", err);
         sessionStorage.removeItem(TWITCH_TOKEN_KEY);
         twitchUser = null;
         updateTwitchAuthUI();
+        updateEditAvatarButton();
       }
     }
 
@@ -938,6 +940,8 @@
       if (shown === 0) {
         grid.innerHTML = '<div class="empty-msg">Aucun Pokémon ne correspond à ce filtre.</div>';
       }
+
+      updateEditAvatarButton();
     }
 
     function escapeHtml(str) {
