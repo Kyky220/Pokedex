@@ -844,11 +844,12 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
     const skinCanvasCache = new Map();
 
     async function getTintedBustCanvas(presetId) {
-      const key = SKIN_PRESETS[presetId] ? presetId : "tan";
-      if (skinCanvasCache.has(key)) return skinCanvasCache.get(key);
+      const skinId = SKIN_PRESETS[presetId] ? presetId : "tan";
+      const cacheKey = `${AVATAR_SIZE}:${skinId}`;
+      if (skinCanvasCache.has(cacheKey)) return skinCanvasCache.get(cacheKey);
 
       const img = await loadBaseBust();
-      const preset = SKIN_PRESETS[key];
+      const preset = SKIN_PRESETS[skinId];
 
       const off = document.createElement("canvas");
       off.width = AVATAR_SIZE;
@@ -886,7 +887,7 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
       }
 
       ctx.putImageData(imageData, 0, 0);
-      skinCanvasCache.set(key, off);
+      skinCanvasCache.set(cachekey, off);
       return off;
     }
 
