@@ -675,7 +675,6 @@
         await loadRemoteAvatar(matchedId || twitchUser.id);
         updateTwitchAuthUI();
 
-        const matchedId = findTrainerIdForTwitchUser(twitchUser);
         if (matchedId && matchedId !== currentId) {
           selectTrainer(matchedId);
         }
