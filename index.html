@@ -714,7 +714,7 @@
       try {
         twitchUser = await fetchTwitchUser(savedToken);
         const matchedId = findTrainerIdForTwitchUser(twitchUser);
-        await loadRemoteAvatar(matchedId || twitchUser.id);
+        await loadRemoteAvatar(matchedId, twitchUser.id);
         updateTwitchAuthUI();
 
         if (matchedId && matchedId !== currentId) {
@@ -879,9 +879,6 @@
         btn.dataset.skin = presetId;
         btn.setAttribute("role", "radio");
         btn.setAttribute("aria-checked", String(presetId === selectedSkin));
-
-        const box = document.createElement("div");
-        box.className = "skin-swatch-box";
 
         const box = document.createElement("div");
         box.className = "skin-swatch-box";
