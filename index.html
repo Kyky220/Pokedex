@@ -193,7 +193,7 @@
 
     .leaderboard {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
       margin-bottom: 20px;
     }
@@ -208,7 +208,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      min-width: 0
+      min-width: 0;
     }
     .lb-card:hover {
       transform: translateY(-2px);
@@ -304,13 +304,13 @@
       font-weight: 800;
       text-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
     }
-    /*.profile-left {
+    .profile-left {
       display: flex;
       align-items: center;
       gap: 14px;
       flex: 1;
       min-width: 0;
-    }*/
+    }
 
 
     .stats {
@@ -455,12 +455,14 @@
     <div class="profile-box" id="profileBox">
       <div class="profile-main">
         <div class="avatar-slot avatar-slot--profile" id="profileAvatar"></div>
-        <div>
-          <span class="profile-name" id="profileName">—</span>
-        </div>
-        <div class="stats" id="profileStats"></div>
-        <div class="progress-wrap">
-          <div class="progress-bar" id="progressBar"></div>
+        <div style="flex:1; min-width:0;">
+          <div>
+            <span class="profile-name" id="profileName">—</span>
+          </div>
+          <div class="stats" id="profileStats"></div>
+          <div class="progress-wrap">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
         </div>
       </div>
       <div class="profile-controls">
@@ -562,14 +564,18 @@
       lb.innerHTML = "";
       sel.innerHTML = "";
 
-      entries.slice(0, 5).forEach(([id, d], idx) => {
+      entries.slice(0, 3).forEach(([id, d], idx) => {
         const total = (d.captures || []).length;
         const shinys = (d.captures || []).filter(c => c.shiny).length;
         const card = document.createElement("div");
         card.className = "lb-card" + (id === currentId ? " active" : "");
         card.innerHTML =
-          `<div class="lb-top"><span>${MEDALS[idx]} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
-          `<div class="lb-sub">${total} Pokémon • ✦ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>`;
+          `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
+          `<div class="lb-content">` +
+            `<div class="lb-top"><span>${MEDALS[idx]} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
+            `<div class="lb-sub">${total} Pokémon • ✦ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>` +
+          `</div>`;
+        renderAvatarInto(card.querySelector("[data-avatar-id]"), id);
         card.onclick = () => selectTrainer(id);
         lb.appendChild(card);
       });
@@ -596,9 +602,8 @@
 
       document.getElementById("profileName").textContent = trainer.pseudo || currentId;
       document.getElementById("profileStats").innerHTML =
-  `<span><strong>${captures.length}</strong> / ${TOTAL_DEX} capturés (${pct}%)</span>` +
-  `<span>✨ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>` +
-  `<div class="progress-wrap"><div class="progress-bar" style="width:${Math.min(100, Number(pct))}%;"></div></div>`;
+        `<span><strong>${captures.length}</strong> / ${TOTAL_DEX} capturés (${pct}%)</span>` +
+        `<span>✨ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>`;
       document.getElementById("progressBar").style.width = Math.min(100, pctNum) + "%";
       renderAvatarInto(document.getElementById("profileAvatar"), currentId);
 
@@ -636,13 +641,6 @@
       if (shown === 0) {
         grid.innerHTML = '<div class="empty-msg">Aucun Pokémon ne correspond à ce filtre.</div>';
       }
-      card.innerHTML =
-          `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
-          `<div class="lb-content">` +
-            `<div class="lb-top"><span>#${idx + 1} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
-            `<div class="lb-sub">${total} Pokémon • ✨ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>` +
-          `</div>`;
-        renderAvatarInto(card.querySelector("[data-avatar-id]"), id);
     }
 
     function escapeHtml(str) {
