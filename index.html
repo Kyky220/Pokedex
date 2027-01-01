@@ -300,6 +300,14 @@
       image-rendering: pixelated;
     }
 
+    .avatar-slot canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
     .avatar-cross {
       width: 62%;
       height: 62%;
@@ -684,7 +692,120 @@
         <line x1="19" y1="5" x2="5" y2="19" stroke="#ffffff" stroke-width="3.2" stroke-linecap="square" />
       </svg>
     `;
+const AVATAR_SIZE = 64; // Résolution interne du canvas (pixel art net)
+    const BASE_BUST_SRC = "./Avatars/base_bust.png";
 
+    const SKIN_PRESETS = {
+      porcelain: { r: 244, g: 213, b: 198, contrast: 1.02 },
+      peach:     { r: 234, g: 185, b: 157, contrast: 1.00 },
+      olive:     { r: 212, g: 158, b: 122, contrast: 1.00 },
+      tan:       { r: 188, g: 130, b: 91,  contrast: 1.02 },
+      umber:     { r: 143, g: 91,  b: 60,  contrast: 1.05 },
+      espresso:  { r: 92,  g: 57,  b: 38,  contrast: 1.08 }
+    };
+
+    // Charge l'image maître une seule fois
+    let baseBustPromise = null;
+    function loadBaseBust() {
+      if (!baseBustPromise) {
+        baseBustPromise = new Promise((resolve, reject) => {
+          const img = new Image();
+          img.crossOrigin = "anonymous";
+          img.onload = () => resolve(img);
+          img.onerror = () => reject(new Error("Impossible de charger base_bust.png"));
+          img.src = BASE_BUST_SRC;
+        });
+      }
+      return baseBustPromise;
+    }
+
+    // Cache des bustes déjà recoloriés par preset (évite les recalculs)
+    const skinCanvasCache = new Map();
+
+    async function getTintedBustCanvas(presetId) {
+      const key = SKIN_PRESETS[presetId] ? presetId : "tan";
+      if (skinCanvasCache.has(key)) return skinCanvasCache.get(key);
+
+      const img = await loadBaseBust();
+      const preset = SKIN_PRESETS[key];
+
+      const off = document.createElement("canvas");
+      off.width = AVATAR_SIZE;
+      off.height = AVATAR_SIZE;
+      const ctx = off.getContext("2d", { willReadFrequently: true });
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(img, 0, 0, AVATAR_SIZE, AVATAR_SIZE);
+
+      const imageData = ctx.getImageData(0, 0, AVATAR_SIZE, AVATAR_SIZE);
+      const data = imageData.data;
+
+      // Calcul de la teinte moyenne de référence (ton moyen du buste)
+      const refLuma = 165;
+
+      for (let i = 0; i < data.length; i += 4) {
+        const a = data[i + 3];
+        if (a < 20) continue; // Ignore la transparence
+
+        const r = data[i];
+        const g = data[i + 1];
+        const b = data[i + 2];
+
+        // Luminance perçue
+        const luma = 0.299 * r + 0.587 * g + 0.114 * b;
+
+        // Protège les contours noirs / très sombres (outline)
+        if (luma < 48) continue;
+
+        // Ratio de luminosité relative pour préserver les ombres et reflets
+        const ratio = Math.pow(luma / refLuma, preset.contrast);
+
+        data[i]     = Math.min(255, Math.max(0, Math.round(preset.r * ratio)));
+        data[i + 1] = Math.min(255, Math.max(0, Math.round(preset.g * ratio)));
+        data[i + 2] = Math.min(255, Math.max(0, Math.round(preset.b * ratio)));
+      }
+
+      ctx.putImageData(imageData, 0, 0);
+      skinCanvasCache.set(key, off);
+      return off;
+    }
+
+    // Remplace ton renderAvatarInto() actuel
+    async function renderAvatarInto(container, playerId) {
+      if (!container) return;
+      const entry = AVATARS?.players?.[playerId] || AVATARS?.default;
+
+      // Si placeholder: "cross" ou pas de config avatar -> croix blanche
+      if (!entry || entry.placeholder === "cross" || !entry.avatar) {
+        container.innerHTML = CROSS_SVG;
+        return;
+      }
+
+      try {
+        const skinId = entry.avatar.skinPreset || "tan";
+        const bustCanvas = await getTintedBustCanvas(skinId);
+
+        const canvas = document.createElement("canvas");
+        canvas.width = AVATAR_SIZE;
+        canvas.height = AVATAR_SIZE;
+        const ctx = canvas.getContext("2d");
+        ctx.imageSmoothingEnabled = false;
+
+        // Calque 1 : Peau recoloriée (buste n°4)
+        ctx.drawImage(bustCanvas, 0, 0);
+
+        // Ici s'empileront les prochains calques (yeux, cheveux, tenues, accessoires) :
+        // const eyes = entry.avatar.eyes;
+        // const hair = entry.avatar.hair;
+        // const outfit = entry.avatar.outfit;
+        // const acc = entry.avatar.accessories;
+
+        container.innerHTML = "";
+        container.appendChild(canvas);
+      } catch (_) {
+        // Fallback propre sur la croix blanche si base_bust.png manque
+        container.innerHTML = CROSS_SVG;
+      }
+    }
     function renderAvatarInto(container, playerId) {
       if (!container) return;
       const entry = AVATARS?.players?.[playerId] || AVATARS?.default;

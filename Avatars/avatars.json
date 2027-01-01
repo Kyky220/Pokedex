@@ -1,4 +1,56 @@
 {
-  "default": { "placeholder": "cross" },
-  "players": {}
+  "version": 1,
+  "default": {
+    "placeholder": "none",
+    "avatar": {
+      "skinPreset": "tan",
+      "eyes": {
+        "style": "neutral",
+        "color": "brown"
+      },
+      "hair": {
+        "style": "none",
+        "color": "dark"
+      },
+      "outfit": {
+        "top": "base"
+      },
+      "accessories": {
+        "headgear": "none",
+        "eyewear": "none",
+        "neck": "none",
+        "aura": "none",
+        "badge": "none"
+      },
+      "frame": "default"
+    }
+  },
+  "players": {
+    "9d500298-006b-44b5-98e1-a06e406adf73": {
+      "placeholder": "none",
+      "updatedAt": "2027-01-01T18:00:00Z",
+      "avatar": {
+        "skinPreset": "olive",
+        "eyes": {
+          "style": "determined",
+          "color": "cyan"
+        },
+        "hair": {
+          "style": "short_messy",
+          "color": "navy"
+        },
+        "outfit": {
+          "top": "hoodie_base"
+        },
+        "accessories": {
+          "headgear": "none",
+          "eyewear": "none",
+          "neck": "none",
+          "aura": "none",
+          "badge": "none"
+        },
+        "frame": "default"
+      }
+    }
+  }
 }
