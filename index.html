@@ -721,13 +721,13 @@
         if (matchedId && matchedId !== currentId) {
           selectTrainer(matchedId);
         }
-        updatePorilfActionButton();
+        updateProfilActionButtons();
       } catch (err) {
         console.error("Twitch auth error:", err);
         sessionStorage.removeItem(TWITCH_TOKEN_KEY);
         twitchUser = null;
         updateTwitchAuthUI();
-        updateProfilActionButton();
+        updateProfilActionButtons();
       }
     }
 
@@ -771,7 +771,7 @@
 
     async function loadRemoteAvatar(playerId, fallbackTwitchId = null) {
       const candidates = [...new Set([playerId, fallbackTwitchId].filter(Boolean))];
-      if (!candidates.length || AVATAR_WORKER_URL.includes("kykypisano")) return;
+      if (!candidates.length || !AVATAR_WORKER_URL) return;
 
       for (const id of candidates) {
         try {
@@ -1053,7 +1053,7 @@
         grid.innerHTML = '<div class="empty-msg">Aucun Pokémon ne correspond à ce filtre.</div>';
       }
 
-      updateProfilActionButton();
+      updateProfilActionButtons();
     }
 
     function escapeHtml(str) {
@@ -1199,7 +1199,6 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
       }
     });
 
-    document.getElementById("search").addEventListener("input", renderAll);
     document.getElementById("trainerSelect").addEventListener("change", e => selectTrainer(e.target.value));
     document.getElementById("genFilter").addEventListener("change", e => {
       genFilter = e.target.value;
