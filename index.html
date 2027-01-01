@@ -359,11 +359,6 @@
       image-rendering: crisp-edges;
     }
 
-    .skin-swatch-label {
-      font-size: 11px;
-      color: var(--muted);
-      line-height: 1.1;
-    }
    /* .avatar-cross {
       width: 62%;
       height: 62%;
@@ -888,11 +883,13 @@
         const box = document.createElement("div");
         box.className = "skin-swatch-box";
 
-        const label = document.createElement("span");
-        label.className = "skin-swatch-label";
-        label.textContent = SKIN_LABELS[presetId] || presetId;
+        const box = document.createElement("div");
+        box.className = "skin-swatch-box";
 
-        btn.append(box, label);
+        btn.setAttribute("aria-label", SKIN_LABELS[presetId] || presetId);
+        btn.title = SKIN_LABELS[presetId] || presetId;
+
+        btn.appendChild(box);
         btn.addEventListener("click", async () => {
           avatarDraftSkin = presetId;
           container.querySelectorAll(".skin-swatch").forEach(el => {
