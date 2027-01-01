@@ -734,11 +734,9 @@ async function initTwitchAuth() {
     if (matchedId && matchedId !== currentId) {
       selectTrainer(matchedId);
     }
-  } catch (_) {
-    sessionStorage.removeItem(TWITCH_TOKEN_KEY);
-    twitchUser = null;
-    updateTwitchAuthUI();
-  }
+  } 
+
+ console.error("Twitch auth error:", err);
 }
 
 document.getElementById("twitchLoginBtn").addEventListener("click", () => {
