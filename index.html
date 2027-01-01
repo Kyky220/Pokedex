@@ -589,6 +589,9 @@
     const TWITCH_REDIRECT_URI = `${window.location.origin}${window.location.pathname}`;
     const TWITCH_TOKEN_KEY = "pokedex_twitch_token";
     const AVATAR_WORKER_URL = "https://kyky220-pokedex-avatars.kykypisano.workers.dev";
+    const TWITCH_ID_TO_TRAINER_ID = {
+      // Optionnel : "28497353": "ton-uuid-dans-data-json"
+    };
 
     let twitchUser = null; // { id, login, display_name }
 
@@ -638,6 +641,9 @@
     function findTrainerIdForTwitchUser(user) {
       if (!user || !DATA?.dresseurs) return null;
       if (DATA.dresseurs[user.id]) return user.id;
+
+      const mapped = TWITCH_ID_TO_TRAINER_ID[String(user.id)];
+      if (mapped && DATA.dresseurs[mapped]) return mapped;
 
       const targetLogin = (user.login || "").toLowerCase();
       const targetName = (user.display_name || "").toLowerCase();
@@ -714,25 +720,29 @@
       btn.style.display = canEditCurrentProfile() ? "" : "none";
     }
 
-    async function loadRemoteAvatar(playerId) {
-      if (!playerId || AVATAR_WORKER_URL.includes("<ton-sous-domaine>")) return;
-      try {
-        const res = await fetch(`${AVATAR_WORKER_URL}/avatar/${encodeURIComponent(playerId)}`);
-        if (!res.ok) return;
-        const json = await res.json();
-        if (json?.avatar?.skinPreset) {
-          AVATARS.players = AVATARS.players || {};
-          AVATARS.players[playerId] = {
-            ...(AVATARS.players[playerId] || {}),
-            placeholder: "avatar",
-            avatar: {
-              ...(AVATARS.players[playerId]?.avatar || {}),
-              skinPreset: json.avatar.skinPreset
-            }
-          };
-        }
-      } catch (_) {
-        // Garde le fallback local Avatars/avatars.json
+    async function loadRemoteAvatar(playerId, fallbackTwitchId = null) {
+      const candidates = [...new Set([playerId, fallbackTwitchId].filter(Boolean))];
+      if (!candidates.length || AVATAR_WORKER_URL.includes("kykypisano")) return;
+
+      for (const id of candidates) {
+        try {
+          const res = await fetch(`${AVATAR_WORKER_URL}/avatar/${encodeURIComponent(id)}`);
+          if (!res.ok) continue;
+          const json = await res.json();
+          if (json?.avatar?.skinPreset) {
+            const targetKey = playerId || id;
+            AVATARS.players = AVATARS.players || {};
+            AVATARS.players[targetKey] = {
+              ...(AVATARS.players[targetKey] || {}),
+              placeholder: "avatar",
+              avatar: {
+                ...(AVATARS.players[targetKey]?.avatar || {}),
+                skinPreset: json.avatar.skinPreset
+              }
+            };
+            return;
+          }
+        } catch (_) {}
       }
     }
 
