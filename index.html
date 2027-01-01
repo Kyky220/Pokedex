@@ -534,7 +534,8 @@
       <button type="button" id="twitchLoginBtn">Connexion Twitch</button>
       <span class="sync" id="twitchAuthStatus" style="display:none;"></span>
       <button type="button" id="twitchLogoutBtn" style="display:none;">Déconnexion</button>
-      <input id="search" type="search" placeholder="Rechercher un dresseur (pseudo ou ID)..." style="min-width:250px;" />
+      <select id="trainerSelect"></select>
+    <!--<input id="search" type="search" placeholder="Rechercher un dresseur (pseudo ou ID)..." style="min-width:250px;" />-->
     </div>
   </header>
 
@@ -556,8 +557,8 @@
         </div>
       </div>
       <div class="profile-controls">
+        <button type="button" id="myProfileBtn" style="display:none;">Mon profil</button>
         <button type="button" id="editAvatarBtn" style="display:none;">Modifier mon avatar</button>
-        <select id="trainerSelect"></select>
         <button type="button" id="copyLinkBtn" title="Copier le lien direct de ce dresseur">Copier le lien</button>
       </div>
     </div>
@@ -720,13 +721,13 @@
         if (matchedId && matchedId !== currentId) {
           selectTrainer(matchedId);
         }
-        updateEditAvatarButton();
+        updatePorilfActionButton();
       } catch (err) {
         console.error("Twitch auth error:", err);
         sessionStorage.removeItem(TWITCH_TOKEN_KEY);
         twitchUser = null;
         updateTwitchAuthUI();
-        updateEditAvatarButton();
+        updateProfilActionButton();
       }
     }
 
@@ -752,10 +753,20 @@
       return Boolean(twitchUser && currentId && myId && String(currentId) === String(myId));
     }
 
-    function updateEditAvatarButton() {
-      const btn = document.getElementById("editAvatarBtn");
-      if (!btn) return;
-      btn.style.display = canEditCurrentProfile() ? "" : "none";
+    function updateProfileActionButtons() {
+      const editBtn = document.getElementById("editAvatarBtn");
+      const myProfileBtn = document.getElementById("myProfileBtn");
+      const myId = getLoggedInTrainerId();
+      const hasMyTrainer = Boolean(twitchUser && myId && DATA?.dresseurs?.[myId]);
+
+      if (editBtn) {
+        editBtn.style.display = canEditCurrentProfile() ? "" : "none";
+      }
+
+      if (myProfileBtn) {
+        const alreadyOnMine = hasMyTrainer && String(currentId) === String(myId);
+        myProfileBtn.style.display = (hasMyTrainer && !alreadyOnMine) ? "" : "none";
+      }
     }
 
     async function loadRemoteAvatar(playerId, fallbackTwitchId = null) {
@@ -948,7 +959,8 @@
     }
 
     function renderAll() {
-      const q = document.getElementById("search").value.toLowerCase().trim();
+      const searchEl = document.getElementById("search");
+      const q = (searchEl?.value || "").toLowerCase().trim();
       const entries = Object.entries(DATA.dresseurs || {}).filter(([id, d]) => {
         if (!q) return true;
         return (d.pseudo || "").toLowerCase().includes(q) || id.toLowerCase().includes(q);
@@ -1041,7 +1053,7 @@
         grid.innerHTML = '<div class="empty-msg">Aucun Pokémon ne correspond à ce filtre.</div>';
       }
 
-      updateEditAvatarButton();
+      updateProfilActionButton();
     }
 
     function escapeHtml(str) {
@@ -1204,9 +1216,15 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
 
     init();
     document.getElementById("editAvatarBtn").addEventListener("click", openAvatarEditor);
-document.getElementById("closeAvatarEditorBtn").addEventListener("click", closeAvatarEditor);
-document.getElementById("cancelAvatarEditorBtn").addEventListener("click", closeAvatarEditor);
-document.getElementById("saveAvatarBtn").addEventListener("click", saveAvatarToWorker);
+    document.getElementById("closeAvatarEditorBtn").addEventListener("click", closeAvatarEditor);
+    document.getElementById("cancelAvatarEditorBtn").addEventListener("click", closeAvatarEditor);
+    document.getElementById("saveAvatarBtn").addEventListener("click", saveAvatarToWorker);
+    document.getElementById("myProfileBtn").addEventListener("click", () => {
+      const myId = getLoggedInTrainerId();
+      if (myId && DATA?.dresseurs?.[myId]) {
+        selectTrainer(myId);
+      }
+    });
 
   </script>
 </body>
