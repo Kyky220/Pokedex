@@ -44,8 +44,8 @@
       pointer-events: none;
       z-index: 0;
       opacity: 0.16;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150' viewBox='0 0 180 150'%3E%3Cg fill='none' stroke='%231b78a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 36 C82 20, 74 14, 70 14 C70 28, 74 44, 83 56 Z'/%3E%3Cpath d='M90 36 C98 20, 106 14, 110 14 C110 28, 106 44, 97 56 Z'/%3E%3Cpath d='M78 58 L54 72 C48 76, 48 84, 56 85 L78 72 Z'/%3E%3Cpath d='M102 58 L126 72 C132 76, 132 84, 124 85 L102 72 Z'/%3E%3Cpath d='M74 75 C66 82, 66 93, 73 95 C78 96, 81 88, 82 80 Z'/%3E%3Cpath d='M106 75 C114 82, 114 93, 107 95 C102 96, 99 88, 98 80 Z'/%3E%3C/g%3E%3C/svg%3E");
-      background-size: 180px 150px;
+      background-image: url("./Images/background.png");
+      /* background-size: 180px 150px;*/
     }
 
     header {
@@ -58,9 +58,10 @@
       justify-content: space-between;
       align-items: center;
       padding: 14px 24px;
+      background-image: url("./Images/bglucario.png");
       background: var(--surface);
       backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 4px solid var(--border);
       box-shadow: 0 8px 28px rgba(4, 9, 22, 0.45);
     }
 
@@ -343,7 +344,7 @@
   <header>
     <div class="brand">
       <span class="brand-mark">✦ POKÉDEX DU STREAM</span>
-      <a class="twitch-pill" href="https://www.twitch.tv/kyky220" target="_blank" rel="noopener">Twitch • kyky220</a>
+      <a class="twitch-pill" href="https://www.twitch.tv/kyky220" target="_blank" rel="noopener">Twitch <img class="twitch-logo" src="./Images/logo-twitch.png" alt="Twitch" /> kyky220</a>
       <span class="sync"><span class="dot"></span> <span id="syncText">Chargement...</span></span>
     </div>
     <div class="header-actions">
