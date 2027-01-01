@@ -43,7 +43,7 @@
       inset: 0;
       pointer-events: none;
       z-index: 0;
-      opacity: 0.16;
+      opacity: 0.75;
       background-image: url("./Images/background.png");
       /* background-size: 180px 150px;*/
     }
@@ -54,17 +54,39 @@
       z-index: 20;
       display: flex;
       flex-wrap: wrap;
+      height: 100px;
       gap: 12px;
       justify-content: space-between;
       align-items: center;
       padding: 14px 24px;
-      background-image: url("./Images/bglucario.png");
-      background: var(--surface);
       backdrop-filter: blur(10px);
       border-bottom: 4px solid var(--border);
       box-shadow: 0 8px 28px rgba(4, 9, 22, 0.45);
     }
-
+    header > * {
+      position: relative;
+      z-index: 2;
+      opacity: 1;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+      background-image: url("./Images/bglucario.png"); 
+      background-repeat: repeat;
+      animation: header-bg-diag 35s linear infinite;
+    }
+    @keyframes header-bg-diag {
+      from {
+        background-position: 0 0;
+      }
+      to {
+        background-position: 1920px -864px; /* décale en diagonale (haut-droite) */
+      }
+    }
     .brand {
       display: flex;
       flex-wrap: wrap;
@@ -95,6 +117,11 @@
     .twitch-pill:hover {
       background: rgba(56, 189, 248, 0.24);
       transform: translateY(-1px);
+    }
+
+    .twitch-logo {
+      width: 12px;
+      height: 12px;
     }
 
     .dot {
