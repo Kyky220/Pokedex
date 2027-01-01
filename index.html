@@ -205,6 +205,9 @@
       padding: 12px 14px;
       cursor: pointer;
       transition: transform .14s, border-color .14s, box-shadow .14s;
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
     .lb-card:hover {
       transform: translateY(-2px);
@@ -213,6 +216,10 @@
     .lb-card.active {
       border-color: var(--gold);
       box-shadow: 0 0 18px rgba(250, 204, 21, 0.22);
+    }
+    .lb-content {
+      flex: 1;
+      min-width: 0;
     }
     .lb-top {
       display: flex;
@@ -232,7 +239,37 @@
       color: var(--cyan);
     }
     .lb-sub { font-size: 12px; color: var(--muted); }
+    .avatar-slot {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
 
+    .avatar-slot--profile {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+    }
+
+    .avatar-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      image-rendering: pixelated;
+    }
+
+    .avatar-cross {
+      width: 62%;
+      height: 62%;
+      display: block;
+    }
     .profile-box {
       background: linear-gradient(135deg, rgba(22, 38, 76, 0.92), rgba(14, 24, 48, 0.94));
       border: 1px solid var(--border-strong);
@@ -247,23 +284,27 @@
       box-shadow: 0 10px 30px rgba(4, 10, 24, 0.4);
     }
 
-    .profile-main { flex: 1 1 360px; }
+    .profile-main { 
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1 1 360px; 
+       min-width: 0;
+    }
 
     .profile-name {
       font-size: 20px;
       font-weight: 800;
       text-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
     }
+    /*.profile-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+    }*/
 
-    .profile-id {
-      font-size: 12px;
-      color: var(--muted);
-      background: rgba(8, 15, 32, 0.75);
-      border: 1px solid var(--border);
-      padding: 2px 8px;
-      border-radius: 6px;
-      margin-left: 8px;
-    }
 
     .stats {
       display: flex;
@@ -405,9 +446,9 @@
 
     <div class="profile-box" id="profileBox">
       <div class="profile-main">
+        <div class="avatar-slot avatar-slot--profile" id="profileAvatar"></div>
         <div>
           <span class="profile-name" id="profileName">—</span>
-          <span class="profile-id" id="profileId">ID: —</span>
         </div>
         <div class="stats" id="profileStats"></div>
         <div class="progress-wrap">
@@ -453,6 +494,7 @@
     };
 
     let DATA = { derniere_maj: "-", dresseurs: {} };
+    let AVATARS = { default: { placeholder: "cross" }, players: {} };
     let currentId = null;
     let statusFilter = "all";
     let genFilter = "all";
@@ -467,6 +509,13 @@
         document.getElementById("grid").innerHTML =
           '<div class="empty-msg">Vérifie que <code>data.json</code> est bien dans le même dossier que <code>index.html</code>.</div>';
         return;
+      }
+
+      try {
+        const avRes = await fetch("./Avatars/avatars.json?t=" + Date.now());
+        if (avRes.ok) AVATARS = await avRes.json();
+      } catch (_) {
+        // Fallback silencieux sur la croix blanche
       }
 
       document.getElementById("syncText").textContent = "Synchro : " + (DATA.derniere_maj || "-");
@@ -538,11 +587,11 @@
       const pct = pctNum.toFixed(1);
 
       document.getElementById("profileName").textContent = trainer.pseudo || currentId;
-      document.getElementById("profileId").textContent = "ID: " + currentId;
       document.getElementById("profileStats").innerHTML =
         `<span><strong>${captures.length}</strong> / ${TOTAL_DEX} capturés (${pct}%)</span>` +
         `<span>✦ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>`;
       document.getElementById("progressBar").style.width = Math.min(100, pctNum) + "%";
+      renderAvatarInto(document.getElementById("profileAvatar"), currentId);
 
       const [startId, endId] = genFilter === "all" ? [1, TOTAL_DEX] : GENS[genFilter];
       const grid = document.getElementById("grid");
@@ -578,12 +627,41 @@
       if (shown === 0) {
         grid.innerHTML = '<div class="empty-msg">Aucun Pokémon ne correspond à ce filtre.</div>';
       }
+      card.innerHTML =
+          `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
+          `<div class="lb-content">` +
+            `<div class="lb-top"><span>#${idx + 1} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
+            `<div class="lb-sub">${total} Pokémon • ✨ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>` +
+          `</div>`;
+        renderAvatarInto(card.querySelector("[data-avatar-id]"), id);
     }
 
     function escapeHtml(str) {
       return String(str).replace(/[&<>"']/g, m => (
         { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]
       ));
+    }
+
+    const CROSS_SVG = `
+      <svg class="avatar-cross" viewBox="0 0 24 24" aria-hidden="true">
+        <line x1="5" y1="5" x2="19" y2="19" stroke="#ffffff" stroke-width="3.2" stroke-linecap="square" />
+        <line x1="19" y1="5" x2="5" y2="19" stroke="#ffffff" stroke-width="3.2" stroke-linecap="square" />
+      </svg>
+    `;
+
+    function renderAvatarInto(container, playerId) {
+      if (!container) return;
+      const entry = AVATARS?.players?.[playerId] || AVATARS?.default;
+      if (entry && entry.src && entry.placeholder !== "cross") {
+        const img = document.createElement("img");
+        img.src = entry.src;
+        img.alt = "Avatar dresseur";
+        img.onerror = () => { container.innerHTML = CROSS_SVG; };
+        container.innerHTML = "";
+        container.appendChild(img);
+      } else {
+        container.innerHTML = CROSS_SVG;
+      }
     }
 
     document.getElementById("copyLinkBtn").addEventListener("click", async () => {
