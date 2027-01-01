@@ -771,7 +771,7 @@
 
     async function loadRemoteAvatar(playerId, fallbackTwitchId = null) {
       const candidates = [...new Set([playerId, fallbackTwitchId].filter(Boolean))];
-      if (!candidates.length || AVATAR_WORKER_URL.includes("kykypisano")) return;
+      if (!candidates.length || !AVATAR_WORKER_URL) return;
 
       for (const id of candidates) {
         try {
