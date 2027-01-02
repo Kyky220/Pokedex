@@ -999,10 +999,10 @@ async function renderAvatarEditorPreview() {
     ctx.imageSmoothingEnabled = false;
     ctx.drawImage(bustCanvas, 0, 0);
 
-    const irisCanvas = await getTintedIrisCanvas("default", avatarDraftIris);
-    ctx.drawImage(irisCanvas, 0, 0);
     const eyeBaseImg = await getEyeBaseImage("default");
     ctx.drawImage(eyeBaseImg, 0, 0);
+    const irisCanvas = await getTintedIrisCanvas("default", avatarDraftIris);
+    ctx.drawImage(irisCanvas, 0, 0);
 
     container.innerHTML = "";
     container.appendChild(canvas);
