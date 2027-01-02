@@ -1203,6 +1203,70 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
       return off;
     }
 
+    /* paramètre des yeux)*/
+    const IRIS_PRESETS = {
+      brown:  { r: 90,  g: 50,  b: 35 },
+      blue:   { r: 40,  g: 110, b: 200 },
+      green:  { r: 45,  g: 145, b: 75 },
+      hazel:  { r: 155, g: 115, b: 45 },
+      purple: { r: 115, g: 60,  b: 155 },
+      gold:   { r: 215, g: 155, b: 25 }
+    };
+
+    const eyeAssetCache = new Map();
+
+    function loadImage(src) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload = () => resolve(img);
+        img.onerror = () => reject(new Error("Impossible de charger " + src));
+        img.src = src;
+      });
+    }
+
+    async function getTintedIrisCanvas(styleId = "default", colorId = "brown") {
+      const safeStyle = styleId === "default" ? "default" : "default";
+      const safeColor = IRIS_PRESETS[colorId] ? colorId : "brown";
+      const cacheKey = `iris:${AVATAR_SIZE}:${safeStyle}:${safeColor}`;
+      if (eyeAssetCache.has(cacheKey)) return eyeAssetCache.get(cacheKey);
+
+      const img = await loadImage(`./Avatars/eyes_${safeStyle}_iris.png`);
+      const preset = IRIS_PRESETS[safeColor];
+
+      const off = document.createElement("canvas");
+      off.width = AVATAR_SIZE;
+      off.height = AVATAR_SIZE;
+      const ctx = off.getContext("2d", { willReadFrequently: true });
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(img, 0, 0, AVATAR_SIZE, AVATAR_SIZE);
+
+      const imageData = ctx.getImageData(0, 0, AVATAR_SIZE, AVATAR_SIZE);
+      const data = imageData.data;
+
+      for (let i = 0; i < data.length; i += 4) {
+        if (data[i + 3] < 20) continue;
+        const factor = data[i] / 255;
+        data[i]     = Math.min(255, Math.round(preset.r * factor));
+        data[i + 1] = Math.min(255, Math.round(preset.g * factor));
+        data[i + 2] = Math.min(255, Math.round(preset.b * factor));
+      }
+
+      ctx.putImageData(imageData, 0, 0);
+      eyeAssetCache.set(cacheKey, off);
+      return off;
+    }
+
+    async function getEyeBaseImage(styleId = "default") {
+      const safeStyle = styleId === "default" ? "default" : "default";
+      const cacheKey = `base:${safeStyle}`;
+      if (eyeAssetCache.has(cacheKey)) return eyeAssetCache.get(cacheKey);
+
+      const img = await loadImage(`./Avatars/eyes_${safeStyle}_base.png`);
+      eyeAssetCache.set(cacheKey, img);
+      return img;
+    }
+
     // Remplace ton renderAvatarInto() actuel
     async function renderAvatarInto(container, playerId) {
       if (!container) return;
@@ -1232,6 +1296,20 @@ const AVATAR_SIZE = 96; // Résolution interne du canvas (pixel art net)
         // const hair = entry.avatar.hair;
         // const outfit = entry.avatar.outfit;
         // const acc = entry.avatar.accessories;
+
+        // Calque 2 : Yeux par défaut (iris teinté + contours/sclère)
+        const eyeStyle = entry.avatar.eyes?.style || "default";
+        const irisColor = entry.avatar.eyes?.irisColor || "brown";
+
+        try {
+          const irisCanvas = await getTintedIrisCanvas(eyeStyle, irisColor);
+          ctx.drawImage(irisCanvas, 0, 0);
+
+          const eyeBaseImg = await getEyeBaseImage(eyeStyle);
+          ctx.drawImage(eyeBaseImg, 0, 0);
+        } catch (_) {
+          // Si les PNG d'yeux ne sont pas encore prêts, on garde juste la peau
+        }
 
         container.innerHTML = "";
         container.appendChild(canvas);
