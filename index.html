@@ -1005,6 +1005,18 @@
       sel.innerHTML = "";
 
       entries.slice(0, 3).forEach(([id, d], idx) => {
+        const total = (d.captures || []).length;
+        const shinys = (d.captures || []).filter(c => c.shiny).length;
+        const card = document.createElement("div");
+        const rankClass = idx < 3 ? ` rank-${idx + 1}` : "";
+        card.className = "lb-card" + rankClass + (id === currentId ? " active" : "");
+        card.innerHTML =
+          `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
+          `<div class="lb-content">` +
+            `<div class="lb-top"><span>${MEDALS[idx]} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
+            `<div class="lb-sub">${total} Pokémon • ✦ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>` +
+          `</div>`;
+
         const slot = card.querySelector("[data-avatar-id]");
         renderAvatarInto(slot, id);
 
@@ -1019,25 +1031,7 @@
             }
           });
         }
-        if (currentId && !remoteAvatarChecked.has(String(currentId))) {
-          syncRemoteAvatarInFlight(currentId).then((hasRemote) => {
-            if (hasRemote) {
-              renderAll();
-            }
-          });
-        }
-        const total = (d.captures || []).length;
-        const shinys = (d.captures || []).filter(c => c.shiny).length;
-        const card = document.createElement("div");
-        const rankClass = idx < 3 ? ` rank-${idx + 1}` : "";
-        card.className = "lb-card" + rankClass + (id === currentId ? " active" : "");
-        card.innerHTML =
-          `<div class="avatar-slot" data-avatar-id="${escapeHtml(id)}"></div>` +
-          `<div class="lb-content">` +
-            `<div class="lb-top"><span>${MEDALS[idx]} ${escapeHtml(d.pseudo || id)}</span><span>${total}</span></div>` +
-            `<div class="lb-sub">${total} Pokémon • ✦ ${shinys} shiny${shinys > 1 ? "s" : ""}</div>` +
-          `</div>`;
-        renderAvatarInto(card.querySelector("[data-avatar-id]"), id);
+
         card.onclick = () => selectTrainer(id);
         lb.appendChild(card);
       });
@@ -1069,6 +1063,17 @@
         `<span>✨ <strong>${shinysCount}</strong> shiny${shinysCount > 1 ? "s" : ""}</span>`;
       document.getElementById("progressBar").style.width = Math.min(100, pctNum) + "%";
       renderAvatarInto(document.getElementById("profileAvatar"), currentId);
+
+      const profileAvatarEl = document.getElementById("profileAvatar");
+      renderAvatarInto(profileAvatarEl, currentId);
+
+      if (currentId && !remoteAvatarChecked.has(String(currentId))) {
+        syncRemoteAvatarInFlight(currentId).then((hasRemote) => {
+          if (hasRemote && profileAvatarEl && profileAvatarEl.isConnected) {
+            renderAvatarInto(profileAvatarEl, currentId);
+          }
+        });
+      }
 
       const [startId, endId] = genFilter === "all" ? [1, TOTAL_DEX] : GENS[genFilter];
       const grid = document.getElementById("grid");
