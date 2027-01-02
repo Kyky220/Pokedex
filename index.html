@@ -720,6 +720,8 @@
 
         if (matchedId && matchedId !== currentId) {
           selectTrainer(matchedId);
+        } else {
+          renderAll();
         }
         updateProfileActionButtons();
       } catch (err) {
@@ -770,12 +772,39 @@
         myProfileBtn.style.display = (hasMyTrainer && !alreadyOnMine) ? "" : "none";*/
       }
     }
+    const remoteAvatarChecked = new Set();
+    const remoteAvatarInFlight = new Map();
 
+    function syncRemoteAvatarInFlight(playerId) {
+      const id = String(playerId || "");
+      if (!id) return Promise.resolve(false);
+
+      if (remoteAvatarChecked.has(id)) {
+        return Promise.resolve(Boolean(AVATARS?.players?.[id]?.avatar?.skinPreset));
+      }
+      if (remoteAvatarInFlight.has(id)) {
+        return remoteAvatarInFlight.get(id);
+      }
+
+      const promise = (async () => {
+        try {
+          await loadRemoteAvatar(id);
+          return Boolean(AVATARS?.players?.[id]?.avatar?.skinPreset);
+        } finally {
+          remoteAvatarChecked.add(id);
+          remoteAvatarInFlight.delete(id);
+        }
+      })();
+
+      remoteAvatarInFlight.set(id, promise);
+      return promise;
+    }
     async function loadRemoteAvatar(playerId, fallbackTwitchId = null) {
       const candidates = [...new Set([playerId, fallbackTwitchId].filter(Boolean))];
       if (!candidates.length || !AVATAR_WORKER_URL) return;
 
       for (const id of candidates) {
+        remoteAvatarChecked.add(String(id));
         try {
           const res = await fetch(`${AVATAR_WORKER_URL}/avatar/${encodeURIComponent(id)}`);
           if (!res.ok) continue;
@@ -844,7 +873,7 @@
             skinPreset: data.avatar.skinPreset
           }
         };
-
+        remoteAvatarChecked.add(String(targetId));
         closeAvatarEditor();
         renderAll();
       } catch (err) {
@@ -976,6 +1005,27 @@
       sel.innerHTML = "";
 
       entries.slice(0, 3).forEach(([id, d], idx) => {
+        const slot = card.querySelector("[data-avatar-id]");
+        renderAvatarInto(slot, id);
+
+        if (!remoteAvatarChecked.has(String(id))) {
+          syncRemoteAvatarInFlight(id).then((hasRemote) => {
+            if (!hasRemote) return;
+            if (slot && slot.isConnected) {
+              renderAvatarInto(slot, id);
+            }
+            if (String(id) === String(currentId)) {
+              renderAvatarInto(document.getElementById("profileAvatar"), currentId);
+            }
+          });
+        }
+        if (currentId && !remoteAvatarChecked.has(String(currentId))) {
+          syncRemoteAvatarInFlight(currentId).then((hasRemote) => {
+            if (hasRemote) {
+              renderAll();
+            }
+          });
+        }
         const total = (d.captures || []).length;
         const shinys = (d.captures || []).filter(c => c.shiny).length;
         const card = document.createElement("div");
