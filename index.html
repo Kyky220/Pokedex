@@ -534,6 +534,7 @@
       <button type="button" id="twitchLoginBtn">Connexion Twitch</button>
       <span class="sync" id="twitchAuthStatus" style="display:none;"></span>
       <button type="button" id="twitchLogoutBtn" style="display:none;">Déconnexion</button>
+      <button type="button" id="myProfileBtn" style="display:none;">Mon profil</button>
       <select id="trainerSelect"></select>
     <!--<input id="search" type="search" placeholder="Rechercher un dresseur (pseudo ou ID)..." style="min-width:250px;" />-->
     </div>
@@ -557,7 +558,6 @@
         </div>
       </div>
       <div class="profile-controls">
-        <button type="button" id="myProfileBtn" style="display:none;">Mon profil</button>
         <button type="button" id="editAvatarBtn" style="display:none;">Modifier mon avatar</button>
         <button type="button" id="copyLinkBtn" title="Copier le lien direct de ce dresseur">Copier le lien</button>
       </div>
@@ -739,6 +739,7 @@
       sessionStorage.removeItem(TWITCH_TOKEN_KEY);
       twitchUser = null;
       updateTwitchAuthUI();
+      updateProfileActionButtons();
     });
 
     let avatarDraftSkin = "tan";
@@ -764,8 +765,9 @@
       }
 
       if (myProfileBtn) {
-        const alreadyOnMine = hasMyTrainer && String(currentId) === String(myId);
-        myProfileBtn.style.display = (hasMyTrainer && !alreadyOnMine) ? "" : "none";
+        myProfileBtn.style.display = hasMyTrainer ? "" : "none";
+        /*const alreadyOnMine = hasMyTrainer && String(currentId) === String(myId);
+        myProfileBtn.style.display = (hasMyTrainer && !alreadyOnMine) ? "" : "none";*/
       }
     }
 
