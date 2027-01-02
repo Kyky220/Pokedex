@@ -296,8 +296,8 @@
     }
 
     .avatar-slot--profile {
-      width: 120px;
-      height: 120px;
+      width: 96px;
+      height: 96px;
       border-radius: 12px;
     }
 
@@ -596,6 +596,8 @@
           <div style="flex:1; display:flex; flex-direction:column; gap:8px;">
             <div style="font-size:13px; color:var(--muted);">Teinte de peau</div>
             <div class="skin-swatches" id="skinSwatches" role="radiogroup" aria-label="Teinte de peau"></div>
+            <div style="font-size:13px; color:var(--muted); margin-top:6px;">Couleur des yeux</div>
+            <div id="irisSwatches" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
             <div id="avatarSaveStatus" style="font-size:12px; color:var(--muted); min-height:16px;"></div>
           </div>
         </div>
@@ -825,15 +827,26 @@
         } catch (_) {}
       }
     }
-
+    /*couleur de l'iris par défault*/
+    let avatarDraftIris = "brown";
+    
     async function openAvatarEditor() {
       const trainerId = getLoggedInTrainerId() || currentId;
       const currentSkin = AVATARS?.players?.[trainerId]?.avatar?.skinPreset || "tan";
+      const currentIris =
+        AVATARS?.players?.[trainerId]?.avatar?.eyes?.irisColor ||
+        AVATARS?.players?.[trainerId]?.avatar?.irisColor ||
+        "brown";
+
       avatarDraftSkin = currentSkin;
+      avatarDraftIris = currentIris;
+
       document.getElementById("avatarSaveStatus").textContent = "";
       document.getElementById("avatarEditorModal").style.display = "flex";
+
       await buildSkinSwatches(currentSkin);
-      await renderAvatarPreviewFromSkin(document.getElementById("avatarEditorPreview"), avatarDraftSkin);
+      buildIrisSwatches(currentIris);
+      await renderAvatarEditorPreview();
     }
 
     function closeAvatarEditor() {
@@ -936,16 +949,67 @@
             el.classList.toggle("active", active);
             el.setAttribute("aria-checked", String(active));
           });
-          await renderAvatarPreviewFromSkin(
-            document.getElementById("avatarEditorPreview"),
-            avatarDraftSkin
-          );
+          await renderAvatarEditorPreview();
         });
 
         container.appendChild(btn);
         await renderAvatarPreviewFromSkin(box, presetId);
       }
     }
+
+    const IRIS_LABELS = {
+  brown: "Marron",
+  blue: "Bleu",
+  green: "Vert",
+  hazel: "Noisette",
+  purple: "Violet",
+  gold: "Or"
+};
+
+function buildIrisSwatches(selectedIris) {
+  const container = document.getElementById("irisSwatches");
+  if (!container) return;
+  container.innerHTML = "";
+
+  for (const [id, rgb] of Object.entries(IRIS_PRESETS)) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = IRIS_LABELS[id] || id;
+    btn.className = id === selectedIris ? "active" : "";
+    btn.style.padding = "5px 9px";
+    btn.style.fontSize = "12px";
+    btn.style.borderLeft = `6px solid rgb(${rgb.r}, ${rgb.g}, ${rgb.b})`;
+    btn.addEventListener("click", async () => {
+      avatarDraftIris = id;
+      buildIrisSwatches(avatarDraftIris);
+      await renderAvatarEditorPreview();
+    });
+    container.appendChild(btn);
+  }
+}
+async function renderAvatarEditorPreview() {
+  const container = document.getElementById("avatarEditorPreview");
+  if (!container) return;
+  try {
+    const bustCanvas = await getTintedBustCanvas(avatarDraftSkin);
+    const canvas = document.createElement("canvas");
+    canvas.width = AVATAR_SIZE;
+    canvas.height = AVATAR_SIZE;
+    const ctx = canvas.getContext("2d");
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(bustCanvas, 0, 0);
+
+    const irisCanvas = await getTintedIrisCanvas("default", avatarDraftIris);
+    ctx.drawImage(irisCanvas, 0, 0);
+    const eyeBaseImg = await getEyeBaseImage("default");
+    ctx.drawImage(eyeBaseImg, 0, 0);
+
+    container.innerHTML = "";
+    container.appendChild(canvas);
+  } catch (_) {
+    await renderAvatarPreviewFromSkin(container, avatarDraftSkin);
+  }
+}
 
     async function init() {
       try {
